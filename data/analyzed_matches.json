@@ -1,399 +1,9 @@
 [
   {
-    "league": "MAINBOLAKAKI PARLAY",
-    "time": "01:30",
-    "home_team": "ITALY SERIE A",
-    "away_team": "Lecce",
-    "selected_odds": 1.8,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa ITALY SERIE A dan Lecce di MAINBOLAKAKI PARLAY."
-  },
-  {
-    "league": "ITALY SERIE A",
-    "time": "01:30",
-    "home_team": "Lecce",
-    "away_team": "Atalanta",
-    "selected_odds": 1.8,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Lecce dan Atalanta di ITALY SERIE A."
-  },
-  {
-    "league": "ITALY SERIE A",
-    "time": "03:45",
-    "home_team": "Cagliari",
-    "away_team": "AC Milan",
-    "selected_odds": 1.72,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Cagliari dan AC Milan di ITALY SERIE A."
-  },
-  {
-    "league": "SPAIN LA LIGA",
+    "league": "ENGLISH PREMIER LEAGUE",
     "time": "04:00",
-    "home_team": "RCD Espanyol",
-    "away_team": "Getafe CF",
-    "selected_odds": 1.73,
-    "prediction": "Away Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa RCD Espanyol dan Getafe CF di SPAIN LA LIGA."
-  },
-  {
-    "league": "NORWAY ELITESERIEN",
-    "time": "02:00",
-    "home_team": "Lillestrom",
-    "away_team": "Ham Kam",
-    "selected_odds": 1.57,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Lillestrom dan Ham Kam di NORWAY ELITESERIEN."
-  },
-  {
-    "league": "DENMARK SUPER LEAGUE",
-    "time": "02:00",
-    "home_team": "Odense BK",
-    "away_team": "Nordsjaelland",
-    "selected_odds": 1.79,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Odense BK dan Nordsjaelland di DENMARK SUPER LEAGUE."
-  },
-  {
-    "league": "LIGA PORTUGAL",
-    "time": "04:15",
-    "home_team": "Benfica",
-    "away_team": "Famalicao",
-    "selected_odds": 1.7,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Benfica dan Famalicao di LIGA PORTUGAL."
-  },
-  {
-    "league": "LIGA PORTUGAL",
-    "time": "04:15",
-    "home_team": "Casa Pia AC",
-    "away_team": "Sporting Braga",
-    "selected_odds": 1.75,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Casa Pia AC dan Sporting Braga di LIGA PORTUGAL."
-  },
-  {
-    "league": "SPAIN LA LIGA 2",
-    "time": "03:30",
-    "home_team": "Real Oviedo",
-    "away_team": "Celta Fortuna",
-    "selected_odds": 1.73,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Real Oviedo dan Celta Fortuna di SPAIN LA LIGA 2."
-  },
-  {
-    "league": "TURKIYE SUPER LEAGUE",
-    "time": "00:00",
-    "home_team": "Goztepe AS",
-    "away_team": "Trabzonspor",
-    "selected_odds": 1.8,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Goztepe AS dan Trabzonspor di TURKIYE SUPER LEAGUE."
-  },
-  {
-    "league": "TURKIYE SUPER LEAGUE",
-    "time": "02:00",
-    "home_team": "Besiktas",
-    "away_team": "Galatasaray",
-    "selected_odds": 1.73,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Besiktas dan Galatasaray di TURKIYE SUPER LEAGUE."
-  },
-  {
-    "league": "RUSSIA PREMIER LEAGUE",
-    "time": "00:30",
-    "home_team": "Fakel Voronezh",
-    "away_team": "Spartak Moscow",
-    "selected_odds": 1.78,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Fakel Voronezh dan Spartak Moscow di RUSSIA PREMIER LEAGUE."
-  },
-  {
-    "league": "ITALY SERIE B",
-    "time": "03:30",
-    "home_team": "Catanzaro",
-    "away_team": "Avellino",
-    "selected_odds": 1.78,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Catanzaro dan Avellino di ITALY SERIE B."
-  },
-  {
-    "league": "ITALY SERIE B",
-    "time": "02:00",
-    "home_team": "Korona Kielce",
-    "away_team": "Cracovia Krakow",
-    "selected_odds": 1.69,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Korona Kielce dan Cracovia Krakow di ITALY SERIE B."
-  },
-  {
-    "league": "ROMANIA SUPERLIGA",
-    "time": "02:00",
-    "home_team": "CS Universitatea Craiova",
-    "away_team": "Dinamo Bucuresti",
-    "selected_odds": 1.63,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa CS Universitatea Craiova dan Dinamo Bucuresti di ROMANIA SUPERLIGA."
-  },
-  {
-    "league": "UKRAINE PREMIER LEAGUE",
-    "time": "19:00",
-    "home_team": "FC Kudrivka",
-    "away_team": "FC Kharkiv",
+    "home_team": "Coventry City",
+    "away_team": "Ipswich Town",
     "selected_odds": 1.74,
     "prediction": "Over Goals",
     "api_stats": {
@@ -413,14 +23,14 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa FC Kudrivka dan FC Kharkiv di UKRAINE PREMIER LEAGUE."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Coventry City dan Ipswich Town di ENGLISH PREMIER LEAGUE."
   },
   {
-    "league": "UKRAINE PREMIER LEAGUE",
-    "time": "00:00",
-    "home_team": "Shakhtar Donetsk",
-    "away_team": "FSC Bukovyna Chernivtsi",
-    "selected_odds": 1.67,
+    "league": "ITALY CUP",
+    "time": "04:00",
+    "home_team": "Inter Milan",
+    "away_team": "Genoa",
+    "selected_odds": 1.55,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -439,14 +49,40 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Shakhtar Donetsk dan FSC Bukovyna Chernivtsi di UKRAINE PREMIER LEAGUE."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Inter Milan dan Genoa di ITALY CUP."
   },
   {
-    "league": "POLAND 1ST LIGA",
-    "time": "00:15",
-    "home_team": "Miedz Legnica",
-    "away_team": "Polonia Bytom",
+    "league": "GERMANY CUP",
+    "time": "01:00",
+    "home_team": "Holstein Kiel",
+    "away_team": "FC Koln",
     "selected_odds": 1.76,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Holstein Kiel dan FC Koln di GERMANY CUP."
+  },
+  {
+    "league": "GERMANY CUP",
+    "time": "01:00",
+    "home_team": "VfB Stuttgart",
+    "away_team": "Dynamo Dresden",
+    "selected_odds": 1.59,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -465,39 +101,13 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Miedz Legnica dan Polonia Bytom di POLAND 1ST LIGA."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa VfB Stuttgart dan Dynamo Dresden di GERMANY CUP."
   },
   {
-    "league": "ARMENIA PREMIER LEAGUE",
-    "time": "19:00",
-    "home_team": "Sardarapat FC",
-    "away_team": "FC Ararat Armenia",
-    "selected_odds": 1.75,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Sardarapat FC dan FC Ararat Armenia di ARMENIA PREMIER LEAGUE."
-  },
-  {
-    "league": "ARMENIA PREMIER LEAGUE",
-    "time": "23:00",
-    "home_team": "FC Gandzasar Kapan",
-    "away_team": "Alashkert FC",
+    "league": "GERMANY CUP",
+    "time": "03:45",
+    "home_team": "Bayern Munchen",
+    "away_team": "Hertha Berlin",
     "selected_odds": 1.78,
     "prediction": "Over Goals",
     "api_stats": {
@@ -517,40 +127,14 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa FC Gandzasar Kapan dan Alashkert FC di ARMENIA PREMIER LEAGUE."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Bayern Munchen dan Hertha Berlin di GERMANY CUP."
   },
   {
-    "league": "RUSSIA FIRST LEAGUE",
-    "time": "22:00",
-    "home_team": "Ural Sverdlovsk Oblast",
-    "away_team": "Shinnik Yaroslavl",
-    "selected_odds": 1.8,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Ural Sverdlovsk Oblast dan Shinnik Yaroslavl di RUSSIA FIRST LEAGUE."
-  },
-  {
-    "league": "RUSSIA FIRST LEAGUE",
-    "time": "23:00",
-    "home_team": "Tekstilshchik Ivanovo",
-    "away_team": "Yenisey Krasnoyarsk",
-    "selected_odds": 1.62,
+    "league": "GERMANY CUP",
+    "time": "03:45",
+    "home_team": "Borussia Monchengladbach",
+    "away_team": "Darmstadt",
+    "selected_odds": 1.5,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -569,66 +153,14 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Tekstilshchik Ivanovo dan Yenisey Krasnoyarsk di RUSSIA FIRST LEAGUE."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Borussia Monchengladbach dan Darmstadt di GERMANY CUP."
   },
   {
-    "league": "RUSSIA FIRST LEAGUE",
-    "time": "23:30",
-    "home_team": "Arsenal Tula",
-    "away_team": "PFC Sochi",
-    "selected_odds": 1.68,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Arsenal Tula dan PFC Sochi di RUSSIA FIRST LEAGUE."
-  },
-  {
-    "league": "ROMANIA LIGA 2",
-    "time": "20:30",
-    "home_team": "Metaloglobus Bucuresti [n]",
-    "away_team": "CSM Cetatea Suceava",
-    "selected_odds": 1.77,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Metaloglobus Bucuresti [n] dan CSM Cetatea Suceava di ROMANIA LIGA 2."
-  },
-  {
-    "league": "ROMANIA LIGA 2",
-    "time": "23:00",
-    "home_team": "FC Chindia Targoviste",
-    "away_team": "SCM Ramnicu Valcea",
-    "selected_odds": 1.72,
+    "league": "AFC CHAMPIONS LEAGUE ELITE",
+    "time": "20:15",
+    "home_team": "Beijing Guoan",
+    "away_team": "Ratchaburi FC",
+    "selected_odds": 1.75,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -647,14 +179,40 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa FC Chindia Targoviste dan SCM Ramnicu Valcea di ROMANIA LIGA 2."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Beijing Guoan dan Ratchaburi FC di AFC CHAMPIONS LEAGUE ELITE."
   },
   {
-    "league": "PORTUGAL LIGA NEXT GEN U23",
-    "time": "01:30",
-    "home_team": "Sporting Lisbon U",
-    "away_team": "Portimonense U",
-    "selected_odds": 1.79,
+    "league": "AFC CHAMPIONS LEAGUE ELITE",
+    "time": "20:15",
+    "home_team": "Buriram United",
+    "away_team": "Kyoto Sanga",
+    "selected_odds": 1.75,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Buriram United dan Kyoto Sanga di AFC CHAMPIONS LEAGUE ELITE."
+  },
+  {
+    "league": "AFC CHAMPIONS LEAGUE ELITE",
+    "time": "20:15",
+    "home_team": "Johor Darul Takzim",
+    "away_team": "Daejeon Hana Citizen",
+    "selected_odds": 1.76,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -673,13 +231,91 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Sporting Lisbon U dan Portimonense U di PORTUGAL LIGA NEXT GEN U23."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Johor Darul Takzim dan Daejeon Hana Citizen di AFC CHAMPIONS LEAGUE ELITE."
   },
   {
-    "league": "PORTUGAL LIGA NEXT GEN U23",
-    "time": "21:30",
-    "home_team": "Italy [w] U",
-    "away_team": "Portugal [w] U",
+    "league": "NETHERLANDS CUP",
+    "time": "01:45",
+    "home_team": "RKC Waalwijk",
+    "away_team": "SC Cambuur",
+    "selected_odds": 1.76,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa RKC Waalwijk dan SC Cambuur di NETHERLANDS CUP."
+  },
+  {
+    "league": "NETHERLANDS CUP",
+    "time": "03:00",
+    "home_team": "Almere City FC",
+    "away_team": "VVSB",
+    "selected_odds": 1.78,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Almere City FC dan VVSB di NETHERLANDS CUP."
+  },
+  {
+    "league": "NETHERLANDS CUP",
+    "time": "03:00",
+    "home_team": "Willem II",
+    "away_team": "SBV Excelsior",
+    "selected_odds": 1.75,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Willem II dan SBV Excelsior di NETHERLANDS CUP."
+  },
+  {
+    "league": "DENMARK CUP",
+    "time": "03:00",
+    "home_team": "Nykobing FC",
+    "away_team": "Brondby IF",
     "selected_odds": 1.64,
     "prediction": "Over Goals",
     "api_stats": {
@@ -699,14 +335,14 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Italy [w] U dan Portugal [w] U di PORTUGAL LIGA NEXT GEN U23."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Nykobing FC dan Brondby IF di DENMARK CUP."
   },
   {
-    "league": "PORTUGAL LIGA NEXT GEN U23",
+    "league": "SWISS CUP",
     "time": "02:00",
-    "home_team": "Netherlands [w] U",
-    "away_team": "Sweden [w] U",
-    "selected_odds": 1.7,
+    "home_team": "SC Bruhl",
+    "away_team": "Aarau",
+    "selected_odds": 1.8,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -725,13 +361,299 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Netherlands [w] U dan Sweden [w] U di PORTUGAL LIGA NEXT GEN U23."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa SC Bruhl dan Aarau di SWISS CUP."
   },
   {
-    "league": "PORTUGAL LIGA NEXT GEN U23",
+    "league": "SWISS CUP",
+    "time": "03:30",
+    "home_team": "Lausanne Sport",
+    "away_team": "Grasshopper",
+    "selected_odds": 1.73,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Lausanne Sport dan Grasshopper di SWISS CUP."
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
     "time": "03:00",
-    "home_team": "England [w] U",
-    "away_team": "Belgium [w] U",
+    "home_team": "Leyton Orient",
+    "away_team": "Peterborough United",
+    "selected_odds": 1.75,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Leyton Orient dan Peterborough United di ENGLISH LEAGUE ONE."
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:45",
+    "home_team": "Barnsley",
+    "away_team": "Wycombe Wanderers",
+    "selected_odds": 1.71,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Barnsley dan Wycombe Wanderers di ENGLISH LEAGUE ONE."
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:45",
+    "home_team": "Blackpool",
+    "away_team": "Luton Town",
+    "selected_odds": 1.54,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Blackpool dan Luton Town di ENGLISH LEAGUE ONE."
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:45",
+    "home_team": "Bradford City",
+    "away_team": "Milton Keynes Dons",
+    "selected_odds": 1.79,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Bradford City dan Milton Keynes Dons di ENGLISH LEAGUE ONE."
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:45",
+    "home_team": "Burton Albion",
+    "away_team": "Wigan Athletic",
+    "selected_odds": 1.7,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Burton Albion dan Wigan Athletic di ENGLISH LEAGUE ONE."
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:45",
+    "home_team": "Cambridge United",
+    "away_team": "Leicester City",
+    "selected_odds": 1.76,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Cambridge United dan Leicester City di ENGLISH LEAGUE ONE."
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:45",
+    "home_team": "Huddersfield Town",
+    "away_team": "Stevenage FC",
+    "selected_odds": 1.75,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Huddersfield Town dan Stevenage FC di ENGLISH LEAGUE ONE."
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:45",
+    "home_team": "Mansfield Town",
+    "away_team": "Stockport County",
+    "selected_odds": 1.74,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Mansfield Town dan Stockport County di ENGLISH LEAGUE ONE."
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:45",
+    "home_team": "Notts County",
+    "away_team": "AFC Wimbledon",
+    "selected_odds": 1.78,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Notts County dan AFC Wimbledon di ENGLISH LEAGUE ONE."
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:45",
+    "home_team": "Oxford United",
+    "away_team": "Sheffield Wednesday",
+    "selected_odds": 1.79,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Oxford United dan Sheffield Wednesday di ENGLISH LEAGUE ONE."
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:45",
+    "home_team": "Plymouth Argyle",
+    "away_team": "Bromley",
     "selected_odds": 1.8,
     "prediction": "Over Goals",
     "api_stats": {
@@ -751,15 +673,15 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa England [w] U dan Belgium [w] U di PORTUGAL LIGA NEXT GEN U23."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Plymouth Argyle dan Bromley di ENGLISH LEAGUE ONE."
   },
   {
-    "league": "PORTUGAL LIGA NEXT GEN U23",
+    "league": "ENGLISH LEAGUE ONE",
     "time": "04:00",
-    "home_team": "Ittihad Riadi Tanger",
-    "away_team": "Hassania Agadir",
-    "selected_odds": 1.8,
-    "prediction": "Away Win",
+    "home_team": "Reading",
+    "away_team": "Doncaster Rovers",
+    "selected_odds": 1.79,
+    "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
       "homeForm": [
@@ -777,6 +699,84 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Ittihad Riadi Tanger dan Hassania Agadir di PORTUGAL LIGA NEXT GEN U23."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Reading dan Doncaster Rovers di ENGLISH LEAGUE ONE."
+  },
+  {
+    "league": "ENGLISH LEAGUE TWO",
+    "time": "03:45",
+    "home_team": "Cheltenham Town",
+    "away_team": "Rochdale",
+    "selected_odds": 1.68,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Cheltenham Town dan Rochdale di ENGLISH LEAGUE TWO."
+  },
+  {
+    "league": "ENGLISH LEAGUE TWO",
+    "time": "03:45",
+    "home_team": "Chesterfield",
+    "away_team": "Exeter City",
+    "selected_odds": 1.52,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Chesterfield dan Exeter City di ENGLISH LEAGUE TWO."
+  },
+  {
+    "league": "ENGLISH LEAGUE TWO",
+    "time": "03:45",
+    "home_team": "Accrington Stanley",
+    "away_team": "Crewe Alexandra",
+    "selected_odds": 1.67,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Accrington Stanley dan Crewe Alexandra di ENGLISH LEAGUE TWO."
   }
 ]
