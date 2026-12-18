@@ -1,60 +1,10 @@
 [
   {
-    "league": "ENGLISH LEAGUE CUP",
-    "time": "04:00",
-    "home_team": "Fleetwood Town",
-    "away_team": "Everton",
-    "selected_odds": 1.79,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "SPAIN CUP",
-    "time": "02:00",
-    "home_team": "Cadiz",
-    "away_team": "Sporting Gijon",
-    "selected_odds": 1.68,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "SPAIN CUP",
-    "time": "02:00",
-    "home_team": "FC Andorra",
-    "away_team": "Tenerife",
-    "selected_odds": 1.8,
+    "league": "MAINBOLAKAKI PARLAY",
+    "time": "01:30",
+    "home_team": "ITALY SERIE A",
+    "away_team": "Frosinone",
+    "selected_odds": 1.78,
     "prediction": "Home Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -75,60 +25,10 @@
     }
   },
   {
-    "league": "SPAIN CUP",
-    "time": "04:00",
-    "home_team": "Granada CF",
-    "away_team": "Athletic Bilbao",
-    "selected_odds": 1.76,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "SPAIN CUP",
-    "time": "04:00",
-    "home_team": "Real Avila CF",
-    "away_team": "Real Madrid",
-    "selected_odds": 1.67,
-    "prediction": "Away Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "UEFA CONFERENCE LEAGUE",
-    "time": "04:00",
-    "home_team": "Ajax",
-    "away_team": "Getafe CF",
+    "league": "ITALY SERIE A",
+    "time": "01:30",
+    "home_team": "Frosinone",
+    "away_team": "Lazio",
     "selected_odds": 1.78,
     "prediction": "Over Goals",
     "api_stats": {
@@ -150,10 +50,35 @@
     }
   },
   {
-    "league": "UEFA CONFERENCE LEAGUE",
-    "time": "04:00",
-    "home_team": "AS Monaco",
-    "away_team": "Lincoln Red Imps FC",
+    "league": "ITALY SERIE A",
+    "time": "03:45",
+    "home_team": "Lecce",
+    "away_team": "Inter Milan",
+    "selected_odds": 1.65,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "GERMANY BUNDESLIGA",
+    "time": "03:30",
+    "home_team": "Bayern Munchen",
+    "away_team": "Werder Bremen",
     "selected_odds": 1.75,
     "prediction": "Over Goals",
     "api_stats": {
@@ -175,61 +100,61 @@
     }
   },
   {
-    "league": "UEFA CONFERENCE LEAGUE",
+    "league": "ENGLISH CHAMPIONSHIP",
     "time": "04:00",
-    "home_team": "Atalanta",
-    "away_team": "Mjallby",
+    "home_team": "West Bromwich Albion",
+    "away_team": "Sheffield United",
+    "selected_odds": 1.78,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "GERMANY BUNDESLIGA 2",
+    "time": "01:30",
+    "home_team": "Energie Cottbus",
+    "away_team": "Holstein Kiel",
+    "selected_odds": 1.7,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "GERMANY BUNDESLIGA 2",
+    "time": "01:30",
+    "home_team": "Nurnberg",
+    "away_team": "VfL Osnabruck",
     "selected_odds": 1.8,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "UEFA CONFERENCE LEAGUE",
-    "time": "04:00",
-    "home_team": "Crvena Zvezda",
-    "away_team": "Trabzonspor",
-    "selected_odds": 1.63,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "UEFA CONFERENCE LEAGUE",
-    "time": "04:00",
-    "home_team": "CS Universitatea Craiova",
-    "away_team": "FC Copenhagen",
-    "selected_odds": 1.69,
     "prediction": "Home Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -250,36 +175,11 @@
     }
   },
   {
-    "league": "UEFA CONFERENCE LEAGUE",
-    "time": "04:00",
-    "home_team": "CSKA Sofia",
-    "away_team": "Thun",
-    "selected_odds": 1.62,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "UEFA CONFERENCE LEAGUE",
-    "time": "04:00",
-    "home_team": "FK Borac Banja Luka",
-    "away_team": "Riga FC",
-    "selected_odds": 1.73,
+    "league": "AUSTRALIA A LEAGUE",
+    "time": "16:40",
+    "home_team": "Sydney FC",
+    "away_team": "Perth Glory",
+    "selected_odds": 1.67,
     "prediction": "Home Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -300,11 +200,11 @@
     }
   },
   {
-    "league": "UEFA CONFERENCE LEAGUE",
-    "time": "04:00",
-    "home_team": "FK Jablonec",
-    "away_team": "Iberia",
-    "selected_odds": 1.76,
+    "league": "AUSTRALIA A LEAGUE",
+    "time": "03:00",
+    "home_team": "Telstar",
+    "away_team": "Willem II",
+    "selected_odds": 1.79,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -325,160 +225,10 @@
     }
   },
   {
-    "league": "UEFA CONFERENCE LEAGUE",
-    "time": "04:00",
-    "home_team": "Inter Club D Escaldes",
-    "away_team": "AGF Aarhus",
-    "selected_odds": 1.73,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "UEFA CONFERENCE LEAGUE",
-    "time": "04:00",
-    "home_team": "KAA Gent",
-    "away_team": "Brann",
-    "selected_odds": 1.57,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "UEFA CONFERENCE LEAGUE",
-    "time": "04:00",
-    "home_team": "Kauno Zalgiris",
-    "away_team": "SC Freiburg",
-    "selected_odds": 1.68,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "UEFA CONFERENCE LEAGUE",
-    "time": "04:00",
-    "home_team": "Lugano",
-    "away_team": "Sint Truidense",
-    "selected_odds": 1.72,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "UEFA CONFERENCE LEAGUE",
-    "time": "04:00",
-    "home_team": "Midtjylland",
-    "away_team": "Hajduk Split",
-    "selected_odds": 1.64,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "UEFA CONFERENCE LEAGUE",
-    "time": "04:00",
-    "home_team": "Nordsjaelland",
-    "away_team": "KuPS",
-    "selected_odds": 1.76,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "UEFA CONFERENCE LEAGUE",
-    "time": "04:00",
-    "home_team": "Pafos FC [n]",
-    "away_team": "Heart of Midlothian",
+    "league": "AUSTRALIA A LEAGUE",
+    "time": "03:45",
+    "home_team": "Royal Antwerp",
+    "away_team": "Oud Heverlee Leuven",
     "selected_odds": 1.74,
     "prediction": "Over Goals",
     "api_stats": {
@@ -500,11 +250,11 @@
     }
   },
   {
-    "league": "UEFA CONFERENCE LEAGUE",
-    "time": "04:00",
-    "home_team": "Panathinaikos",
-    "away_team": "Brighton & Hove Albion",
-    "selected_odds": 1.73,
+    "league": "TURKIYE SUPER LEAGUE",
+    "time": "01:00",
+    "home_team": "Amed SK",
+    "away_team": "Goztepe AS",
+    "selected_odds": 1.66,
     "prediction": "Home Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -525,11 +275,11 @@
     }
   },
   {
-    "league": "UEFA CONFERENCE LEAGUE",
-    "time": "04:00",
-    "home_team": "Sporting Braga",
-    "away_team": "Egnatia Rrogozhine",
-    "selected_odds": 1.72,
+    "league": "TURKIYE SUPER LEAGUE",
+    "time": "01:00",
+    "home_team": "Kasimpasa",
+    "away_team": "Fenerbahce",
+    "selected_odds": 1.76,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -550,36 +300,11 @@
     }
   },
   {
-    "league": "UEFA CONFERENCE LEAGUE",
-    "time": "04:00",
-    "home_team": "Twente",
-    "away_team": "Kairat Almaty",
-    "selected_odds": 1.77,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "NETHERLANDS CUP",
-    "time": "01:45",
-    "home_team": "Excelsior",
-    "away_team": "NEC Nijmegen",
-    "selected_odds": 1.78,
+    "league": "ITALY SERIE B",
+    "time": "03:30",
+    "home_team": "Hellas Verona",
+    "away_team": "Cremonese",
+    "selected_odds": 1.71,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -602,9 +327,34 @@
   {
     "league": "INDONESIA SUPER LEAGUE",
     "time": "16:30",
-    "home_team": "PSM Makassar",
-    "away_team": "Garudayaksa FC",
-    "selected_odds": 1.8,
+    "home_team": "Persik Kediri",
+    "away_team": "Java United FC",
+    "selected_odds": 1.74,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "INDONESIA SUPER LEAGUE",
+    "time": "16:30",
+    "home_team": "PSS Sleman",
+    "away_team": "Persijap Jepara",
+    "selected_odds": 1.56,
     "prediction": "Home Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -627,9 +377,9 @@
   {
     "league": "INDONESIA SUPER LEAGUE",
     "time": "20:00",
-    "home_team": "Dewa United FC",
-    "away_team": "Isenmulang Kalteng FC",
-    "selected_odds": 1.75,
+    "home_team": "Bali United",
+    "away_team": "PSIM Yogyakarta",
+    "selected_odds": 1.76,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -651,10 +401,10 @@
   },
   {
     "league": "INDONESIA SUPER LEAGUE",
-    "time": "03:00",
-    "home_team": "Wisla Plock",
-    "away_team": "Lech Poznan",
-    "selected_odds": 1.76,
+    "time": "20:00",
+    "home_team": "Persita Tangerang",
+    "away_team": "Persebaya Surabaya",
+    "selected_odds": 1.74,
     "prediction": "Home Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -675,11 +425,11 @@
     }
   },
   {
-    "league": "ENGLISH LEAGUE TWO",
-    "time": "04:00",
-    "home_team": "Crewe Alexandra",
-    "away_team": "Salford City",
-    "selected_odds": 1.64,
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:45",
+    "home_team": "Cambridge United",
+    "away_team": "Stevenage FC",
+    "selected_odds": 1.78,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -700,11 +450,11 @@
     }
   },
   {
-    "league": "ENGLISH LEAGUE TWO",
-    "time": "01:00",
-    "home_team": "Kongsvinger",
-    "away_team": "Ham Kam",
-    "selected_odds": 1.69,
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:00",
+    "home_team": "De Graafschap",
+    "away_team": "Heracles Almelo",
+    "selected_odds": 1.7,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -725,12 +475,262 @@
     }
   },
   {
-    "league": "SAUDI ARABIA PRO LEAGUE",
-    "time": "22:45",
-    "home_team": "Al Riyadh",
-    "away_team": "Al Ittihad Jeddah",
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:00",
+    "home_team": "Dordrecht",
+    "away_team": "Den Bosch",
+    "selected_odds": 1.66,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:00",
+    "home_team": "Helmond Sport",
+    "away_team": "Jong AZ Alkmaar",
     "selected_odds": 1.76,
     "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:00",
+    "home_team": "Jong PSV Eindhoven",
+    "away_team": "FC Eindhoven",
+    "selected_odds": 1.74,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:00",
+    "home_team": "MVV Maastricht",
+    "away_team": "TOP Oss",
+    "selected_odds": 1.78,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:00",
+    "home_team": "NAC Breda",
+    "away_team": "Roda JC",
+    "selected_odds": 1.7,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:00",
+    "home_team": "RKC Waalwijk",
+    "away_team": "Jong Ajax",
+    "selected_odds": 1.78,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:00",
+    "home_team": "Volendam",
+    "away_team": "FC Emmen",
+    "selected_odds": 1.73,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "FRANCE CUP",
+    "time": "01:00",
+    "home_team": "Nice",
+    "away_team": "Toulouse",
+    "selected_odds": 1.75,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "FRANCE CUP",
+    "time": "03:45",
+    "home_team": "Clermont Foot",
+    "away_team": "Red Star Saint Ouen",
+    "selected_odds": 1.8,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ROMANIA SUPERLIGA",
+    "time": "23:00",
+    "home_team": "Farul Constanta",
+    "away_team": "FC Arges",
+    "selected_odds": 1.72,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ROMANIA SUPERLIGA",
+    "time": "02:00",
+    "home_team": "CFR Cluj",
+    "away_team": "FC Corvinul Hunedoara",
+    "selected_odds": 1.73,
+    "prediction": "Home Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
       "homeForm": [
