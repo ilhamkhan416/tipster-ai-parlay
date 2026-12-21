@@ -1,252 +1,10 @@
 [
   {
     "league": "ENGLISH PREMIER LEAGUE",
-    "time": "22:00",
-    "home": "Brighton & Hove Albion",
-    "away": "Ipswich Town",
-    "odds": 1.74,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "ENGLISH PREMIER LEAGUE",
-    "time": "22:00",
-    "home": "Nottingham Forest",
-    "away": "Everton",
-    "odds": 1.69,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "ENGLISH PREMIER LEAGUE",
-    "time": "00:30",
-    "home": "Arsenal",
-    "away": "Manchester United",
-    "odds": 1.79,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "ITALY SERIE A",
-    "time": "19:30",
-    "home": "Fiorentina",
-    "away": "Bologna",
-    "odds": 1.69,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "ITALY SERIE A",
-    "time": "22:00",
-    "home": "Torino",
-    "away": "Cagliari",
-    "odds": 1.76,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "ITALY SERIE A",
-    "time": "22:00",
-    "home": "Venezia",
-    "away": "Monza",
-    "odds": 1.7,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "ITALY SERIE A",
-    "time": "01:00",
-    "home": "Genoa",
-    "away": "Udinese",
+    "time": "04:00",
+    "home": "Chelsea",
+    "away": "Aston Villa",
     "odds": 1.8,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "ITALY SERIE A",
-    "time": "03:45",
-    "home": "Atalanta",
-    "away": "Napoli",
-    "odds": 1.75,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "SPAIN LA LIGA",
-    "time": "21:00",
-    "home": "Rayo Vallecano",
-    "away": "Malaga",
-    "odds": 1.54,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "SPAIN LA LIGA",
-    "time": "23:15",
-    "home": "Celta Vigo",
-    "away": "Atletico de Madrid",
-    "odds": 1.72,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "SPAIN LA LIGA",
-    "time": "01:30",
-    "home": "Deportivo Alaves",
-    "away": "Elche",
-    "odds": 1.76,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "SPAIN LA LIGA",
-    "time": "01:30",
-    "home": "Getafe CF",
-    "away": "Levante UD",
-    "odds": 1.73,
     "pick": "Over Goals",
     "home_form": [
       "W",
@@ -266,141 +24,9 @@
   {
     "league": "SPAIN LA LIGA",
     "time": "04:00",
-    "home": "Deportivo La Coruna",
-    "away": "Real Madrid",
-    "odds": 1.53,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "GERMANY BUNDESLIGA",
-    "time": "22:30",
-    "home": "SC Freiburg",
-    "away": "VfB Stuttgart",
-    "odds": 1.75,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "GERMANY BUNDESLIGA",
-    "time": "00:30",
-    "home": "Union Berlin",
-    "away": "TSG   Hoffenheim",
-    "odds": 1.8,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "GERMANY BUNDESLIGA",
-    "time": "02:30",
-    "home": "Schalke",
-    "away": "Borussia Monchengladbach",
-    "odds": 1.7,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "GERMANY BUNDESLIGA 2",
-    "time": "20:30",
-    "home": "Darmstadt",
-    "away": "Greuther Furth",
-    "odds": 1.71,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "GERMANY BUNDESLIGA 2",
-    "time": "20:30",
-    "home": "FC Heidenheim",
-    "away": "Eintracht Braunschweig",
-    "odds": 1.75,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "GERMANY BUNDESLIGA 2",
-    "time": "20:30",
-    "home": "Hannover",
-    "away": "Kaiserslautern",
-    "odds": 1.69,
+    "home": "Athletic Bilbao",
+    "away": "Real Betis",
+    "odds": 1.78,
     "pick": "Over Goals",
     "home_form": [
       "W",
@@ -420,119 +46,9 @@
   {
     "league": "AUSTRALIA A LEAGUE",
     "time": "16:00",
-    "home": "Adelaide United",
-    "away": "Newcastle Jets",
-    "odds": 1.76,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "AUSTRALIA A LEAGUE",
-    "time": "19:15",
-    "home": "NEC Nijmegen",
-    "away": "ADO Den Haag",
-    "odds": 1.71,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "AUSTRALIA A LEAGUE",
-    "time": "21:30",
-    "home": "Feyenoord",
-    "away": "Twente",
-    "odds": 1.72,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "AUSTRALIA A LEAGUE",
-    "time": "21:30",
-    "home": "SC Cambuur",
-    "away": "Groningen",
-    "odds": 1.75,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "AUSTRALIA A LEAGUE",
-    "time": "23:45",
-    "home": "Go Ahead Eagles",
-    "away": "Ajax",
-    "odds": 1.53,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "AUSTRALIA A LEAGUE",
-    "time": "03:00",
-    "home": "PSV Eindhoven",
-    "away": "PEC Zwolle",
-    "odds": 1.8,
+    "home": "Macarthur FC",
+    "away": "Central Coast Mariners",
+    "odds": 1.79,
     "pick": "Over Goals",
     "home_form": [
       "W",
@@ -551,11 +67,11 @@
   },
   {
     "league": "LIGA PORTUGAL",
-    "time": "23:30",
-    "home": "Nacional da Madeira",
-    "away": "Moreirense",
-    "odds": 1.76,
-    "pick": "Away Win",
+    "time": "02:45",
+    "home": "Rio Ave",
+    "away": "Benfica",
+    "odds": 1.73,
+    "pick": "Over Goals",
     "home_form": [
       "W",
       "D",
@@ -573,9 +89,31 @@
   },
   {
     "league": "LIGA PORTUGAL",
-    "time": "02:00",
-    "home": "Estrela da Amadora",
-    "away": "Maritimo",
+    "time": "04:45",
+    "home": "Famalicao",
+    "away": "Porto",
+    "odds": 1.76,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "SPAIN LA LIGA 2",
+    "time": "03:30",
+    "home": "Celta Fortuna",
+    "away": "CD Eldense",
     "odds": 1.8,
     "pick": "Home Win",
     "home_form": [
@@ -594,11 +132,55 @@
     ]
   },
   {
-    "league": "LIGA PORTUGAL",
-    "time": "04:30",
-    "home": "CD Santa Clara",
-    "away": "Vitoria Guimaraes",
+    "league": "TURKIYE SUPER LEAGUE",
+    "time": "01:00",
+    "home": "Trabzonspor",
+    "away": "Kocaelispor",
+    "odds": 1.79,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "INDONESIA SUPER LEAGUE",
+    "time": "16:30",
+    "home": "Isenmulang Kalteng FC",
+    "away": "PSM Makassar",
     "odds": 1.77,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "INDONESIA SUPER LEAGUE",
+    "time": "01:00",
+    "home": "Ham Kam",
+    "away": "Kongsvinger",
+    "odds": 1.58,
     "pick": "Over Goals",
     "home_form": [
       "W",
@@ -616,11 +198,121 @@
     ]
   },
   {
-    "league": "SWISS SUPER LEAGUE",
-    "time": "21:00",
-    "home": "Vaduz",
-    "away": "Lugano",
+    "league": "ROMANIA SUPERLIGA",
+    "time": "02:00",
+    "home": "CS Universitatea Craiova",
+    "away": "Otelul Galati",
+    "odds": 1.68,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "SAUDI ARABIA PRO LEAGUE",
+    "time": "22:45",
+    "home": "Al Riyadh",
+    "away": "Al Hilal Riyadh",
+    "odds": 1.62,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "SAUDI ARABIA PRO LEAGUE",
+    "time": "01:00",
+    "home": "Al Ittihad Jeddah",
+    "away": "Al Shabab Riyadh",
+    "odds": 1.76,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "SAUDI ARABIA PRO LEAGUE",
+    "time": "01:00",
+    "home": "Krasava ENY Ypsonas FC",
+    "away": "Omonia Aradippou",
     "odds": 1.75,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "SAUDI ARABIA PRO LEAGUE",
+    "time": "01:00",
+    "home": "Olympiakos Nicosia FC",
+    "away": "Pafos FC",
+    "odds": 1.57,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ISRAEL PREMIER LEAGUE",
+    "time": "02:30",
+    "home": "Maccabi Haifa",
+    "away": "Maccabi Tel Aviv",
+    "odds": 1.78,
     "pick": "Over Goals",
     "home_form": [
       "W",
@@ -638,11 +330,319 @@
     ]
   },
   {
-    "league": "SWISS SUPER LEAGUE",
-    "time": "23:30",
-    "home": "Servette",
-    "away": "Young Boys",
+    "league": "AZERBAIJAN PREMIER LEAGUE",
+    "time": "18:30",
+    "home": "Imisli FK",
+    "away": "Sabah Baku",
+    "odds": 1.74,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "AZERBAIJAN PREMIER LEAGUE",
+    "time": "22:00",
+    "home": "Shafa Baku FK",
+    "away": "FK Qarabag",
+    "odds": 1.76,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "AZERBAIJAN PREMIER LEAGUE",
+    "time": "22:00",
+    "home": "Mardin   Spor",
+    "away": "Pendikspor",
     "odds": 1.8,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "AZERBAIJAN PREMIER LEAGUE",
+    "time": "01:00",
+    "home": "Manisa FK",
+    "away": "Sariyer SK",
+    "odds": 1.72,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "VIETNAM LEAGUE 1",
+    "time": "19:00",
+    "home": "SHB Da Nang FC",
+    "away": "Cong An Ha Noi FC",
+    "odds": 1.65,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "VIETNAM LEAGUE 1",
+    "time": "19:00",
+    "home": "Hai Phong FC",
+    "away": "Cong An Ho Chi Minh City FC",
+    "odds": 1.72,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "VIETNAM LEAGUE 1",
+    "time": "19:00",
+    "home": "Bac Ninh FC",
+    "away": "Thanh Hoa FC",
+    "odds": 1.78,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "VIETNAM LEAGUE 1",
+    "time": "20:15",
+    "home": "Ha Noi FC",
+    "away": "Thep Xanh Nam Dinh",
+    "odds": 1.63,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "OMAN PROFESSIONAL LEAGUE",
+    "time": "20:50",
+    "home": "Sohar",
+    "away": "Al Nasr [OMA]",
+    "odds": 1.76,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "OMAN PROFESSIONAL LEAGUE",
+    "time": "23:10",
+    "home": "Al Shabab [OMA]",
+    "away": "Saham",
+    "odds": 1.61,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "OMAN PROFESSIONAL LEAGUE",
+    "time": "23:10",
+    "home": "Fanja SC",
+    "away": "SUR Club [OMA]",
+    "odds": 1.72,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ITALY PRIMAVERA 1 CHAMPIONSHIP",
+    "time": "20:00",
+    "home": "Sassuolo U",
+    "away": "AS Roma U",
+    "odds": 1.66,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ITALY PRIMAVERA 1 CHAMPIONSHIP",
+    "time": "03:45",
+    "home": "Redditch United",
+    "away": "Worcester City",
+    "odds": 1.79,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH WOMEN SUPER LEAGUE 2",
+    "time": "01:00",
+    "home": "Bristol City [w]",
+    "away": "Nottingham Forest [w]",
+    "odds": 1.8,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "GERMANY WOMEN BUNDESLIGA",
+    "time": "01:00",
+    "home": "VfL Wolfsburg [w]",
+    "away": "Union Berlin [w]",
+    "odds": 1.76,
     "pick": "Over Goals",
     "home_form": [
       "W",
