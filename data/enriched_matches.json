@@ -1,11 +1,11 @@
 [
   {
-    "league": "ENGLISH PREMIER LEAGUE",
+    "league": "MAINBOLAKAKI PARLAY",
     "time": "04:00",
-    "home_team": "Chelsea",
-    "away_team": "Aston Villa",
-    "selected_odds": 1.8,
-    "prediction": "Over Goals",
+    "home_team": "ITALY SUPER CUP",
+    "away_team": "Inter Milan",
+    "selected_odds": 1.76,
+    "prediction": "Home Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
       "homeForm": [
@@ -25,36 +25,11 @@
     }
   },
   {
-    "league": "SPAIN LA LIGA",
+    "league": "ITALY SUPER CUP",
     "time": "04:00",
-    "home_team": "Athletic Bilbao",
-    "away_team": "Real Betis",
-    "selected_odds": 1.78,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "AUSTRALIA A LEAGUE",
-    "time": "16:00",
-    "home_team": "Macarthur FC",
-    "away_team": "Central Coast Mariners",
-    "selected_odds": 1.79,
+    "home_team": "Inter Milan",
+    "away_team": "Lazio",
+    "selected_odds": 1.76,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -77,8 +52,8 @@
   {
     "league": "LIGA PORTUGAL",
     "time": "02:45",
-    "home_team": "Rio Ave",
-    "away_team": "Benfica",
+    "home_team": "Sporting Braga",
+    "away_team": "Academico Viseu",
     "selected_odds": 1.73,
     "prediction": "Over Goals",
     "api_stats": {
@@ -102,59 +77,9 @@
   {
     "league": "LIGA PORTUGAL",
     "time": "04:45",
-    "home_team": "Famalicao",
-    "away_team": "Porto",
-    "selected_odds": 1.76,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "SPAIN LA LIGA 2",
-    "time": "03:30",
-    "home_team": "Celta Fortuna",
-    "away_team": "CD Eldense",
-    "selected_odds": 1.8,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "TURKIYE SUPER LEAGUE",
-    "time": "01:00",
-    "home_team": "Trabzonspor",
-    "away_team": "Kocaelispor",
-    "selected_odds": 1.79,
+    "home_team": "Sporting Lisbon",
+    "away_team": "Estoril",
+    "selected_odds": 1.5,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -177,83 +102,8 @@
   {
     "league": "INDONESIA SUPER LEAGUE",
     "time": "16:30",
-    "home_team": "Isenmulang Kalteng FC",
-    "away_team": "PSM Makassar",
-    "selected_odds": 1.77,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "INDONESIA SUPER LEAGUE",
-    "time": "01:00",
-    "home_team": "Ham Kam",
-    "away_team": "Kongsvinger",
-    "selected_odds": 1.58,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "ROMANIA SUPERLIGA",
-    "time": "02:00",
-    "home_team": "CS Universitatea Craiova",
-    "away_team": "Otelul Galati",
-    "selected_odds": 1.68,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "SAUDI ARABIA PRO LEAGUE",
-    "time": "22:45",
-    "home_team": "Al Riyadh",
-    "away_team": "Al Hilal Riyadh",
+    "home_team": "Dewa United FC",
+    "away_team": "Bali United",
     "selected_odds": 1.62,
     "prediction": "Over Goals",
     "api_stats": {
@@ -275,10 +125,10 @@
     }
   },
   {
-    "league": "SAUDI ARABIA PRO LEAGUE",
-    "time": "01:00",
-    "home_team": "Al Ittihad Jeddah",
-    "away_team": "Al Shabab Riyadh",
+    "league": "INDONESIA SUPER LEAGUE",
+    "time": "16:30",
+    "home_team": "Java United FC",
+    "away_team": "PSS Sleman",
     "selected_odds": 1.76,
     "prediction": "Over Goals",
     "api_stats": {
@@ -300,135 +150,10 @@
     }
   },
   {
-    "league": "SAUDI ARABIA PRO LEAGUE",
-    "time": "01:00",
-    "home_team": "Krasava ENY Ypsonas FC",
-    "away_team": "Omonia Aradippou",
-    "selected_odds": 1.75,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "SAUDI ARABIA PRO LEAGUE",
-    "time": "01:00",
-    "home_team": "Olympiakos Nicosia FC",
-    "away_team": "Pafos FC",
-    "selected_odds": 1.57,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "ISRAEL PREMIER LEAGUE",
-    "time": "02:30",
-    "home_team": "Maccabi Haifa",
-    "away_team": "Maccabi Tel Aviv",
-    "selected_odds": 1.78,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "AZERBAIJAN PREMIER LEAGUE",
-    "time": "18:30",
-    "home_team": "Imisli FK",
-    "away_team": "Sabah Baku",
-    "selected_odds": 1.74,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "AZERBAIJAN PREMIER LEAGUE",
-    "time": "22:00",
-    "home_team": "Shafa Baku FK",
-    "away_team": "FK Qarabag",
-    "selected_odds": 1.76,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "AZERBAIJAN PREMIER LEAGUE",
-    "time": "22:00",
-    "home_team": "Mardin   Spor",
-    "away_team": "Pendikspor",
+    "league": "INDONESIA SUPER LEAGUE",
+    "time": "16:30",
+    "home_team": "PSIM Yogyakarta",
+    "away_team": "Garudayaksa FC",
     "selected_odds": 1.8,
     "prediction": "Home Win",
     "api_stats": {
@@ -450,36 +175,11 @@
     }
   },
   {
-    "league": "AZERBAIJAN PREMIER LEAGUE",
-    "time": "01:00",
-    "home_team": "Manisa FK",
-    "away_team": "Sariyer SK",
-    "selected_odds": 1.72,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "VIETNAM LEAGUE 1",
-    "time": "19:00",
-    "home_team": "SHB Da Nang FC",
-    "away_team": "Cong An Ha Noi FC",
-    "selected_odds": 1.65,
+    "league": "INDONESIA SUPER LEAGUE",
+    "time": "20:00",
+    "home_team": "Persebaya Surabaya",
+    "away_team": "Persik Kediri",
+    "selected_odds": 1.68,
     "prediction": "Home Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -500,10 +200,35 @@
     }
   },
   {
-    "league": "VIETNAM LEAGUE 1",
+    "league": "INDONESIA SUPER LEAGUE",
+    "time": "20:00",
+    "home_team": "Persijap Jepara",
+    "away_team": "Persija Jakarta",
+    "selected_odds": 1.79,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "THAILAND LEAGUE 1",
     "time": "19:00",
-    "home_team": "Hai Phong FC",
-    "away_team": "Cong An Ho Chi Minh City FC",
+    "home_team": "Rayong FC",
+    "away_team": "Sisaket United",
     "selected_odds": 1.72,
     "prediction": "Over Goals",
     "api_stats": {
@@ -525,10 +250,135 @@
     }
   },
   {
-    "league": "VIETNAM LEAGUE 1",
-    "time": "19:00",
-    "home_team": "Bac Ninh FC",
-    "away_team": "Thanh Hoa FC",
+    "league": "THAILAND LEAGUE 1",
+    "time": "20:00",
+    "home_team": "Bangkok United",
+    "away_team": "Chiangrai United",
+    "selected_odds": 1.8,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "03:45",
+    "home_team": "Mansfield Town",
+    "away_team": "Leyton Orient",
+    "selected_odds": 1.76,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "EGYPT PREMIER LEAGUE",
+    "time": "23:00",
+    "home_team": "Abu Qir Fertilizers SC",
+    "away_team": "Wadi Degla SC",
+    "selected_odds": 1.57,
+    "prediction": "Away Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "EGYPT PREMIER LEAGUE",
+    "time": "23:00",
+    "home_team": "Asyut Petroleum",
+    "away_team": "Enppi",
+    "selected_odds": 1.71,
+    "prediction": "Away Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "EGYPT PREMIER LEAGUE",
+    "time": "02:00",
+    "home_team": "Ghazl El Mahalla",
+    "away_team": "Arab Contractors",
+    "selected_odds": 1.65,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "EGYPT PREMIER LEAGUE",
+    "time": "02:00",
+    "home_team": "National Bank of Egypt SC",
+    "away_team": "El Qanah FC",
     "selected_odds": 1.78,
     "prediction": "Home Win",
     "api_stats": {
@@ -550,11 +400,11 @@
     }
   },
   {
-    "league": "VIETNAM LEAGUE 1",
-    "time": "20:15",
-    "home_team": "Ha Noi FC",
-    "away_team": "Thep Xanh Nam Dinh",
-    "selected_odds": 1.63,
+    "league": "LIGA PORTUGAL 2",
+    "time": "02:00",
+    "home_team": "Porto B",
+    "away_team": "Sporting Lisbon B",
+    "selected_odds": 1.69,
     "prediction": "Home Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -575,61 +425,11 @@
     }
   },
   {
-    "league": "OMAN PROFESSIONAL LEAGUE",
-    "time": "20:50",
-    "home_team": "Sohar",
-    "away_team": "Al Nasr [OMA]",
-    "selected_odds": 1.76,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "OMAN PROFESSIONAL LEAGUE",
-    "time": "23:10",
-    "home_team": "Al Shabab [OMA]",
-    "away_team": "Saham",
-    "selected_odds": 1.61,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "OMAN PROFESSIONAL LEAGUE",
-    "time": "23:10",
-    "home_team": "Fanja SC",
-    "away_team": "SUR Club [OMA]",
-    "selected_odds": 1.72,
+    "league": "WALES PREMIER LEAGUE",
+    "time": "03:45",
+    "home_team": "Caernarfon Town",
+    "away_team": "Haverfordwest County",
+    "selected_odds": 1.8,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -650,10 +450,160 @@
     }
   },
   {
-    "league": "ITALY PRIMAVERA 1 CHAMPIONSHIP",
-    "time": "20:00",
-    "home_team": "Sassuolo U",
-    "away_team": "AS Roma U",
+    "league": "AZERBAIJAN PREMIER LEAGUE",
+    "time": "23:00",
+    "home_team": "Sumgayit FK",
+    "away_team": "FC Kapaz",
+    "selected_odds": 1.7,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH FOOTBALL LEAGUE TROPHY",
+    "time": "03:00",
+    "home_team": "Barnet",
+    "away_team": "Leicester City",
+    "selected_odds": 1.61,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH FOOTBALL LEAGUE TROPHY",
+    "time": "03:00",
+    "home_team": "Notts County",
+    "away_team": "Blackpool",
+    "selected_odds": 1.8,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "VIETNAM LEAGUE 1",
+    "time": "18:00",
+    "home_team": "Hoang Anh Gia Lai",
+    "away_team": "Hong Linh Ha Tinh",
+    "selected_odds": 1.8,
+    "prediction": "Away Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "VIETNAM LEAGUE 1",
+    "time": "19:00",
+    "home_team": "Ninh Binh",
+    "away_team": "The Cong   Viettel",
+    "selected_odds": 1.78,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "OMAN PROFESSIONAL LEAGUE",
+    "time": "20:45",
+    "home_team": "Samail",
+    "away_team": "Oman Club",
+    "selected_odds": 1.6,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "OMAN PROFESSIONAL LEAGUE",
+    "time": "21:10",
+    "home_team": "Dhofar Club",
+    "away_team": "Bahla Club",
     "selected_odds": 1.66,
     "prediction": "Over Goals",
     "api_stats": {
@@ -675,11 +625,11 @@
     }
   },
   {
-    "league": "ITALY PRIMAVERA 1 CHAMPIONSHIP",
-    "time": "03:45",
-    "home_team": "Redditch United",
-    "away_team": "Worcester City",
-    "selected_odds": 1.79,
+    "league": "OMAN PROFESSIONAL LEAGUE",
+    "time": "23:30",
+    "home_team": "Al Musannah SC",
+    "away_team": "Al Seeb",
+    "selected_odds": 1.8,
     "prediction": "Home Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -700,10 +650,35 @@
     }
   },
   {
-    "league": "ENGLISH WOMEN SUPER LEAGUE 2",
-    "time": "01:00",
-    "home_team": "Bristol City [w]",
-    "away_team": "Nottingham Forest [w]",
+    "league": "OMAN PROFESSIONAL LEAGUE",
+    "time": "03:00",
+    "home_team": "CR Belouizdad",
+    "away_team": "JS Kabylie",
+    "selected_odds": 1.7,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "PORTUGAL LIGA NEXT GEN U23",
+    "time": "19:00",
+    "home_team": "Portimonense U",
+    "away_team": "Leixoes U",
     "selected_odds": 1.8,
     "prediction": "Over Goals",
     "api_stats": {
@@ -725,11 +700,36 @@
     }
   },
   {
-    "league": "GERMANY WOMEN BUNDESLIGA",
-    "time": "01:00",
-    "home_team": "VfL Wolfsburg [w]",
-    "away_team": "Union Berlin [w]",
-    "selected_odds": 1.76,
+    "league": "PORTUGAL LIGA NEXT GEN U23",
+    "time": "19:00",
+    "home_team": "SC Farense U",
+    "away_team": "Penafiel U",
+    "selected_odds": 1.72,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "PORTUGAL LIGA NEXT GEN U23",
+    "time": "19:00",
+    "home_team": "Sporting Braga U",
+    "away_team": "Estrela da Amadora U",
+    "selected_odds": 1.58,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
