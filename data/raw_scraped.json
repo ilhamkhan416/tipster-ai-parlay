@@ -1,142 +1,10 @@
 [
   {
-    "league": "MAINBOLAKAKI PARLAY",
-    "time": "17:30",
-    "home": "JAPAN EMPEROR CUP",
-    "away": "FC Machida Zelvia",
-    "odds": 1.77,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "JAPAN EMPEROR CUP",
-    "time": "17:30",
-    "home": "FC Machida Zelvia",
-    "away": "Kashiwa Reysol",
-    "odds": 1.77,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "JAPAN EMPEROR CUP",
-    "time": "17:30",
-    "home": "Sanfrecce Hiroshima",
-    "away": "Gamba Osaka",
-    "odds": 1.75,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "JAPAN EMPEROR CUP",
-    "time": "18:00",
-    "home": "Kashima Antlers",
-    "away": "Shimizu S Pulse",
-    "odds": 1.69,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "JAPAN EMPEROR CUP",
-    "time": "18:00",
-    "home": "Yokohama FC",
-    "away": "Yokohama F Marinos",
-    "odds": 1.57,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
     "league": "INDONESIA SUPER LEAGUE",
     "time": "16:30",
-    "home": "Madura United",
-    "away": "Persita Tangerang",
-    "odds": 1.8,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "INDONESIA SUPER LEAGUE",
-    "time": "20:00",
-    "home": "Persib Bandung",
-    "away": "Bhayangkara Presisi Lampung",
-    "odds": 1.8,
+    "home": "Borneo FC Samarinda",
+    "away": "Arema FC",
+    "odds": 1.55,
     "pick": "Over Goals",
     "home_form": [
       "W",
@@ -156,32 +24,10 @@
   {
     "league": "THAILAND LEAGUE 1",
     "time": "19:00",
-    "home": "Rasi Salai United",
-    "away": "PT Prachuap FC",
-    "odds": 1.76,
+    "home": "Pattani FC",
+    "away": "Chonburi FC",
+    "odds": 1.73,
     "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "THAILAND LEAGUE 1",
-    "time": "19:30",
-    "home": "Sukhothai FC",
-    "away": "BG Pathum United",
-    "odds": 1.67,
-    "pick": "Home Win",
     "home_form": [
       "W",
       "D",
@@ -200,31 +46,9 @@
   {
     "league": "THAILAND LEAGUE 1",
     "time": "20:00",
-    "home": "Uthai Thani FC",
-    "away": "Buriram United",
-    "odds": 1.66,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "SAUDI ARABIA SUPER CUP",
-    "time": "00:00",
-    "home": "Al Ahli Jeddah [n]",
-    "away": "Al Nassr Riyadh",
-    "odds": 1.66,
+    "home": "Lamphun Warrior FC",
+    "away": "Ratchaburi FC",
+    "odds": 1.8,
     "pick": "Over Goals",
     "home_form": [
       "W",
@@ -244,120 +68,54 @@
   {
     "league": "EGYPT PREMIER LEAGUE",
     "time": "23:00",
-    "home": "Al Masry SC",
-    "away": "El Gouna",
+    "home": "Al Ittihad Alexandria",
+    "away": "ZED FC",
+    "odds": 1.66,
+    "pick": "Away Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "EGYPT PREMIER LEAGUE",
+    "time": "02:00",
+    "home": "Ceramica Cleopatra FC",
+    "away": "Al Ahly Cairo",
+    "odds": 1.74,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "EGYPT PREMIER LEAGUE",
+    "time": "02:00",
+    "home": "Petrojet",
+    "away": "Modern Sport FC",
     "odds": 1.69,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "EGYPT PREMIER LEAGUE",
-    "time": "02:00",
-    "home": "EL Zamalek",
-    "away": "Talaea El Gaish SC",
-    "odds": 1.72,
     "pick": "Away Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "EGYPT PREMIER LEAGUE",
-    "time": "02:00",
-    "home": "Smouha SC",
-    "away": "Pyramids FC",
-    "odds": 1.7,
-    "pick": "Away Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "GREECE SUPER LEAGUE",
-    "time": "02:00",
-    "home": "Olympiacos",
-    "away": "AEK Athens",
-    "odds": 1.79,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "LIGA PORTUGAL 2",
-    "time": "02:00",
-    "home": "Portimonense",
-    "away": "Lusitania FC Lourosa",
-    "odds": 1.72,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "LIGA PORTUGAL 2",
-    "time": "04:15",
-    "home": "CD Tondela",
-    "away": "Benfica B",
-    "odds": 1.79,
-    "pick": "Home Win",
     "home_form": [
       "W",
       "D",
@@ -376,31 +134,9 @@
   {
     "league": "UAE PRO LEAGUE",
     "time": "20:50",
-    "home": "Al Ittihad Kalba",
-    "away": "Baniyas SC",
-    "odds": 1.78,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "UAE PRO LEAGUE",
-    "time": "20:50",
-    "home": "Hatta Dubai",
-    "away": "United FC Dubai",
-    "odds": 1.73,
+    "home": "Al Nasr SC Dubai",
+    "away": "Khor Fakkan",
+    "odds": 1.72,
     "pick": "Over Goals",
     "home_form": [
       "W",
@@ -420,141 +156,9 @@
   {
     "league": "UAE PRO LEAGUE",
     "time": "23:35",
-    "home": "Ajman",
-    "away": "Al Wasl",
-    "odds": 1.56,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "GREECE CUP",
-    "time": "23:00",
-    "home": "AE Kifisia FC",
-    "away": "FC Kalamata",
-    "odds": 1.7,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "GREECE CUP",
-    "time": "23:00",
-    "home": "OFI Crete",
-    "away": "Asteras Tripolis",
-    "odds": 1.74,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "GREECE CUP",
-    "time": "01:00",
-    "home": "PAOK Thessaloniki",
-    "away": "AE Larissa",
-    "odds": 1.75,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "SCOTLAND CHAMPIONSHIP",
-    "time": "03:30",
-    "home": "Arbroath",
-    "away": "Inverness CT",
-    "odds": 1.76,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "SCOTLAND CHAMPIONSHIP",
-    "time": "03:45",
-    "home": "Ayr United",
-    "away": "Greenock Morton",
-    "odds": 1.62,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "JORDAN PRO LEAGUE",
-    "time": "21:00",
-    "home": "Al Salt",
-    "away": "Doqarah SC",
-    "odds": 1.71,
+    "home": "Al Sharjah",
+    "away": "Al Ain Abu Dhabi",
+    "odds": 1.78,
     "pick": "Over Goals",
     "home_form": [
       "W",
@@ -573,10 +177,32 @@
   },
   {
     "league": "JORDAN PRO LEAGUE",
-    "time": "00:00",
-    "home": "Al Hussein [JOR]",
-    "away": "Shabab Al Ordon [JOR]",
-    "odds": 1.74,
+    "time": "20:00",
+    "home": "Al Jazeera [JOR]",
+    "away": "Al Arabi Irbid",
+    "odds": 1.66,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ALBANIA SUPERLIGA",
+    "time": "01:30",
+    "home": "Teuta Durres",
+    "away": "Egnatia Rrogozhine",
+    "odds": 1.78,
     "pick": "Over Goals",
     "home_form": [
       "W",
@@ -594,32 +220,10 @@
     ]
   },
   {
-    "league": "JORDAN PRO LEAGUE",
-    "time": "21:00",
-    "home": "AS Marsa",
-    "away": "Club Africain",
-    "odds": 1.74,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "SCOTLAND LEAGUE 1",
-    "time": "03:45",
-    "home": "Ross County",
-    "away": "Montrose",
+    "league": "ALBANIA SUPERLIGA",
+    "time": "01:30",
+    "home": "Dinamo City",
+    "away": "KF Tirana",
     "odds": 1.72,
     "pick": "Over Goals",
     "home_form": [
@@ -638,12 +242,100 @@
     ]
   },
   {
-    "league": "SCOTLAND LEAGUE 2",
-    "time": "03:45",
-    "home": "Elgin City",
-    "away": "Forfar Athletic",
-    "odds": 1.76,
+    "league": "TURKIYE CUP QUALIFIERS",
+    "time": "18:00",
+    "home": "Gaziantep FK",
+    "away": "Balikesirspor",
+    "odds": 1.61,
     "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "TURKIYE CUP QUALIFIERS",
+    "time": "20:00",
+    "home": "Ankara Keciorengucu",
+    "away": "Kocaelispor",
+    "odds": 1.8,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "TURKIYE CUP QUALIFIERS",
+    "time": "22:00",
+    "home": "Goztepe AS",
+    "away": "Corum FK",
+    "odds": 1.54,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "TURKIYE CUP QUALIFIERS",
+    "time": "00:00",
+    "home": "Trabzonspor",
+    "away": "Sebat SK",
+    "odds": 1.6,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "TURKIYE CUP QUALIFIERS",
+    "time": "02:00",
+    "home": "Raja Casablanca",
+    "away": "Wydad Casablanca",
+    "odds": 1.72,
+    "pick": "Away Win",
     "home_form": [
       "W",
       "D",
