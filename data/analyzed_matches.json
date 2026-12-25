@@ -1,166 +1,10 @@
 [
   {
-    "league": "INDONESIA SUPER LEAGUE",
-    "time": "16:30",
-    "home_team": "Borneo FC Samarinda",
-    "away_team": "Arema FC",
-    "selected_odds": 1.55,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Borneo FC Samarinda dan Arema FC di INDONESIA SUPER LEAGUE."
-  },
-  {
-    "league": "THAILAND LEAGUE 1",
-    "time": "19:00",
-    "home_team": "Pattani FC",
-    "away_team": "Chonburi FC",
-    "selected_odds": 1.73,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Pattani FC dan Chonburi FC di THAILAND LEAGUE 1."
-  },
-  {
-    "league": "THAILAND LEAGUE 1",
-    "time": "20:00",
-    "home_team": "Lamphun Warrior FC",
-    "away_team": "Ratchaburi FC",
-    "selected_odds": 1.8,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Lamphun Warrior FC dan Ratchaburi FC di THAILAND LEAGUE 1."
-  },
-  {
-    "league": "EGYPT PREMIER LEAGUE",
-    "time": "23:00",
-    "home_team": "Al Ittihad Alexandria",
-    "away_team": "ZED FC",
-    "selected_odds": 1.66,
-    "prediction": "Away Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Al Ittihad Alexandria dan ZED FC di EGYPT PREMIER LEAGUE."
-  },
-  {
-    "league": "EGYPT PREMIER LEAGUE",
-    "time": "02:00",
-    "home_team": "Ceramica Cleopatra FC",
-    "away_team": "Al Ahly Cairo",
-    "selected_odds": 1.74,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Ceramica Cleopatra FC dan Al Ahly Cairo di EGYPT PREMIER LEAGUE."
-  },
-  {
-    "league": "EGYPT PREMIER LEAGUE",
-    "time": "02:00",
-    "home_team": "Petrojet",
-    "away_team": "Modern Sport FC",
-    "selected_odds": 1.69,
-    "prediction": "Away Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Petrojet dan Modern Sport FC di EGYPT PREMIER LEAGUE."
-  },
-  {
     "league": "UAE PRO LEAGUE",
     "time": "20:50",
-    "home_team": "Al Nasr SC Dubai",
-    "away_team": "Khor Fakkan",
-    "selected_odds": 1.72,
+    "home_team": "Al Jazira Abu Dhabi",
+    "away_team": "Al Dhafra",
+    "selected_odds": 1.58,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -179,40 +23,14 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Al Nasr SC Dubai dan Khor Fakkan di UAE PRO LEAGUE."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Al Jazira Abu Dhabi dan Al Dhafra di UAE PRO LEAGUE."
   },
   {
     "league": "UAE PRO LEAGUE",
     "time": "23:35",
-    "home_team": "Al Sharjah",
-    "away_team": "Al Ain Abu Dhabi",
-    "selected_odds": 1.78,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Al Sharjah dan Al Ain Abu Dhabi di UAE PRO LEAGUE."
-  },
-  {
-    "league": "JORDAN PRO LEAGUE",
-    "time": "20:00",
-    "home_team": "Al Jazeera [JOR]",
-    "away_team": "Al Arabi Irbid",
-    "selected_odds": 1.66,
+    "home_team": "Shabab Al Ahli Dubai",
+    "away_team": "Al Wahda Abu Dhabi",
+    "selected_odds": 1.68,
     "prediction": "Home Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -231,13 +49,39 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Al Jazeera [JOR] dan Al Arabi Irbid di JORDAN PRO LEAGUE."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Shabab Al Ahli Dubai dan Al Wahda Abu Dhabi di UAE PRO LEAGUE."
   },
   {
-    "league": "ALBANIA SUPERLIGA",
-    "time": "01:30",
-    "home_team": "Teuta Durres",
-    "away_team": "Egnatia Rrogozhine",
+    "league": "BAHRAIN PREMIER LEAGUE",
+    "time": "23:00",
+    "home_team": "Al Ittifaq Maqaba",
+    "away_team": "Aali Club",
+    "selected_odds": 1.67,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Al Ittifaq Maqaba dan Aali Club di BAHRAIN PREMIER LEAGUE."
+  },
+  {
+    "league": "BAHRAIN PREMIER LEAGUE",
+    "time": "23:00",
+    "home_team": "Manama Club",
+    "away_team": "Al Najma Manama",
     "selected_odds": 1.78,
     "prediction": "Over Goals",
     "api_stats": {
@@ -257,144 +101,14 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Teuta Durres dan Egnatia Rrogozhine di ALBANIA SUPERLIGA."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Manama Club dan Al Najma Manama di BAHRAIN PREMIER LEAGUE."
   },
   {
-    "league": "ALBANIA SUPERLIGA",
-    "time": "01:30",
-    "home_team": "Dinamo City",
-    "away_team": "KF Tirana",
-    "selected_odds": 1.72,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Dinamo City dan KF Tirana di ALBANIA SUPERLIGA."
-  },
-  {
-    "league": "TURKIYE CUP QUALIFIERS",
-    "time": "18:00",
-    "home_team": "Gaziantep FK",
-    "away_team": "Balikesirspor",
-    "selected_odds": 1.61,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Gaziantep FK dan Balikesirspor di TURKIYE CUP QUALIFIERS."
-  },
-  {
-    "league": "TURKIYE CUP QUALIFIERS",
-    "time": "20:00",
-    "home_team": "Ankara Keciorengucu",
-    "away_team": "Kocaelispor",
-    "selected_odds": 1.8,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Ankara Keciorengucu dan Kocaelispor di TURKIYE CUP QUALIFIERS."
-  },
-  {
-    "league": "TURKIYE CUP QUALIFIERS",
+    "league": "JORDAN PRO LEAGUE",
     "time": "22:00",
-    "home_team": "Goztepe AS",
-    "away_team": "Corum FK",
-    "selected_odds": 1.54,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Goztepe AS dan Corum FK di TURKIYE CUP QUALIFIERS."
-  },
-  {
-    "league": "TURKIYE CUP QUALIFIERS",
-    "time": "00:00",
-    "home_team": "Trabzonspor",
-    "away_team": "Sebat SK",
-    "selected_odds": 1.6,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Trabzonspor dan Sebat SK di TURKIYE CUP QUALIFIERS."
-  },
-  {
-    "league": "TURKIYE CUP QUALIFIERS",
-    "time": "02:00",
-    "home_team": "Raja Casablanca",
-    "away_team": "Wydad Casablanca",
-    "selected_odds": 1.72,
+    "home_team": "Al Ramtha [n]",
+    "away_team": "Al Wehdat Amman",
+    "selected_odds": 1.75,
     "prediction": "Away Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -413,6 +127,188 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Raja Casablanca dan Wydad Casablanca di TURKIYE CUP QUALIFIERS."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Al Ramtha [n] dan Al Wehdat Amman di JORDAN PRO LEAGUE."
+  },
+  {
+    "league": "VIETNAM LEAGUE 1",
+    "time": "20:15",
+    "home_team": "Cong An Ha Noi FC",
+    "away_team": "Bac Ninh FC",
+    "selected_odds": 1.79,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Cong An Ha Noi FC dan Bac Ninh FC di VIETNAM LEAGUE 1."
+  },
+  {
+    "league": "OMAN SULTAN CUP",
+    "time": "23:45",
+    "home_team": "Al Nasr [OMA]",
+    "away_team": "Fanja SC",
+    "selected_odds": 1.75,
+    "prediction": "Away Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Al Nasr [OMA] dan Fanja SC di OMAN SULTAN CUP."
+  },
+  {
+    "league": "OMAN SULTAN CUP",
+    "time": "21:00",
+    "home_team": "CA Bizertin",
+    "away_team": "PS Sakiet Eddaier",
+    "selected_odds": 1.7,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa CA Bizertin dan PS Sakiet Eddaier di OMAN SULTAN CUP."
+  },
+  {
+    "league": "OMAN SULTAN CUP",
+    "time": "21:00",
+    "home_team": "Stade Tunisien",
+    "away_team": "JS Omrane",
+    "selected_odds": 1.78,
+    "prediction": "Away Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Stade Tunisien dan JS Omrane di OMAN SULTAN CUP."
+  },
+  {
+    "league": "ISRAEL STATE CUP",
+    "time": "20:00",
+    "home_team": "Hapoel Jerusalem",
+    "away_team": "Hapoel Haifa",
+    "selected_odds": 1.8,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Hapoel Jerusalem dan Hapoel Haifa di ISRAEL STATE CUP."
+  },
+  {
+    "league": "ISRAEL STATE CUP",
+    "time": "15:00",
+    "home_team": "Eastern SC",
+    "away_team": "Tai Po",
+    "selected_odds": 1.79,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Eastern SC dan Tai Po di ISRAEL STATE CUP."
+  },
+  {
+    "league": "ISRAEL STATE CUP",
+    "time": "00:00",
+    "home_team": "Kawkab Marrakech",
+    "away_team": "FUS Rabat",
+    "selected_odds": 1.78,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Kawkab Marrakech dan FUS Rabat di ISRAEL STATE CUP."
   }
 ]

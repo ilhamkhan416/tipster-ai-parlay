@@ -1,142 +1,10 @@
 [
   {
-    "league": "INDONESIA SUPER LEAGUE",
-    "time": "16:30",
-    "home": "Borneo FC Samarinda",
-    "away": "Arema FC",
-    "odds": 1.55,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "THAILAND LEAGUE 1",
-    "time": "19:00",
-    "home": "Pattani FC",
-    "away": "Chonburi FC",
-    "odds": 1.73,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "THAILAND LEAGUE 1",
-    "time": "20:00",
-    "home": "Lamphun Warrior FC",
-    "away": "Ratchaburi FC",
-    "odds": 1.8,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "EGYPT PREMIER LEAGUE",
-    "time": "23:00",
-    "home": "Al Ittihad Alexandria",
-    "away": "ZED FC",
-    "odds": 1.66,
-    "pick": "Away Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "EGYPT PREMIER LEAGUE",
-    "time": "02:00",
-    "home": "Ceramica Cleopatra FC",
-    "away": "Al Ahly Cairo",
-    "odds": 1.74,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "EGYPT PREMIER LEAGUE",
-    "time": "02:00",
-    "home": "Petrojet",
-    "away": "Modern Sport FC",
-    "odds": 1.69,
-    "pick": "Away Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
     "league": "UAE PRO LEAGUE",
     "time": "20:50",
-    "home": "Al Nasr SC Dubai",
-    "away": "Khor Fakkan",
-    "odds": 1.72,
+    "home": "Al Jazira Abu Dhabi",
+    "away": "Al Dhafra",
+    "odds": 1.58,
     "pick": "Over Goals",
     "home_form": [
       "W",
@@ -156,8 +24,52 @@
   {
     "league": "UAE PRO LEAGUE",
     "time": "23:35",
-    "home": "Al Sharjah",
-    "away": "Al Ain Abu Dhabi",
+    "home": "Shabab Al Ahli Dubai",
+    "away": "Al Wahda Abu Dhabi",
+    "odds": 1.68,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "BAHRAIN PREMIER LEAGUE",
+    "time": "23:00",
+    "home": "Al Ittifaq Maqaba",
+    "away": "Aali Club",
+    "odds": 1.67,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "BAHRAIN PREMIER LEAGUE",
+    "time": "23:00",
+    "home": "Manama Club",
+    "away": "Al Najma Manama",
     "odds": 1.78,
     "pick": "Over Goals",
     "home_form": [
@@ -177,10 +89,120 @@
   },
   {
     "league": "JORDAN PRO LEAGUE",
+    "time": "22:00",
+    "home": "Al Ramtha [n]",
+    "away": "Al Wehdat Amman",
+    "odds": 1.75,
+    "pick": "Away Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "VIETNAM LEAGUE 1",
+    "time": "20:15",
+    "home": "Cong An Ha Noi FC",
+    "away": "Bac Ninh FC",
+    "odds": 1.79,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "OMAN SULTAN CUP",
+    "time": "23:45",
+    "home": "Al Nasr [OMA]",
+    "away": "Fanja SC",
+    "odds": 1.75,
+    "pick": "Away Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "OMAN SULTAN CUP",
+    "time": "21:00",
+    "home": "CA Bizertin",
+    "away": "PS Sakiet Eddaier",
+    "odds": 1.7,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "OMAN SULTAN CUP",
+    "time": "21:00",
+    "home": "Stade Tunisien",
+    "away": "JS Omrane",
+    "odds": 1.78,
+    "pick": "Away Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ISRAEL STATE CUP",
     "time": "20:00",
-    "home": "Al Jazeera [JOR]",
-    "away": "Al Arabi Irbid",
-    "odds": 1.66,
+    "home": "Hapoel Jerusalem",
+    "away": "Hapoel Haifa",
+    "odds": 1.8,
     "pick": "Home Win",
     "home_form": [
       "W",
@@ -198,144 +220,34 @@
     ]
   },
   {
-    "league": "ALBANIA SUPERLIGA",
-    "time": "01:30",
-    "home": "Teuta Durres",
-    "away": "Egnatia Rrogozhine",
+    "league": "ISRAEL STATE CUP",
+    "time": "15:00",
+    "home": "Eastern SC",
+    "away": "Tai Po",
+    "odds": 1.79,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ISRAEL STATE CUP",
+    "time": "00:00",
+    "home": "Kawkab Marrakech",
+    "away": "FUS Rabat",
     "odds": 1.78,
     "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "ALBANIA SUPERLIGA",
-    "time": "01:30",
-    "home": "Dinamo City",
-    "away": "KF Tirana",
-    "odds": 1.72,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "TURKIYE CUP QUALIFIERS",
-    "time": "18:00",
-    "home": "Gaziantep FK",
-    "away": "Balikesirspor",
-    "odds": 1.61,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "TURKIYE CUP QUALIFIERS",
-    "time": "20:00",
-    "home": "Ankara Keciorengucu",
-    "away": "Kocaelispor",
-    "odds": 1.8,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "TURKIYE CUP QUALIFIERS",
-    "time": "22:00",
-    "home": "Goztepe AS",
-    "away": "Corum FK",
-    "odds": 1.54,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "TURKIYE CUP QUALIFIERS",
-    "time": "00:00",
-    "home": "Trabzonspor",
-    "away": "Sebat SK",
-    "odds": 1.6,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "TURKIYE CUP QUALIFIERS",
-    "time": "02:00",
-    "home": "Raja Casablanca",
-    "away": "Wydad Casablanca",
-    "odds": 1.72,
-    "pick": "Away Win",
     "home_form": [
       "W",
       "D",
