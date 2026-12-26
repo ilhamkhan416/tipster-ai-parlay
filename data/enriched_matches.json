@@ -1,35 +1,10 @@
 [
   {
-    "league": "UAE PRO LEAGUE",
-    "time": "20:50",
-    "home_team": "Al Jazira Abu Dhabi",
-    "away_team": "Al Dhafra",
-    "selected_odds": 1.58,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "UAE PRO LEAGUE",
-    "time": "23:35",
-    "home_team": "Shabab Al Ahli Dubai",
-    "away_team": "Al Wahda Abu Dhabi",
-    "selected_odds": 1.68,
+    "league": "ENGLISH PREMIER LEAGUE",
+    "time": "20:30",
+    "home_team": "Aston Villa",
+    "away_team": "Leeds United",
+    "selected_odds": 1.75,
     "prediction": "Home Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -50,36 +25,36 @@
     }
   },
   {
-    "league": "BAHRAIN PREMIER LEAGUE",
+    "league": "ENGLISH PREMIER LEAGUE",
     "time": "23:00",
-    "home_team": "Al Ittifaq Maqaba",
-    "away_team": "Aali Club",
-    "selected_odds": 1.67,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "BAHRAIN PREMIER LEAGUE",
-    "time": "23:00",
-    "home_team": "Manama Club",
-    "away_team": "Al Najma Manama",
+    "home_team": "Fulham",
+    "away_team": "Brighton & Hove Albion",
     "selected_odds": 1.78,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH PREMIER LEAGUE",
+    "time": "23:00",
+    "home_team": "Ipswich Town",
+    "away_team": "Brentford",
+    "selected_odds": 1.67,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -100,12 +75,12 @@
     }
   },
   {
-    "league": "JORDAN PRO LEAGUE",
-    "time": "22:00",
-    "home_team": "Al Ramtha [n]",
-    "away_team": "Al Wehdat Amman",
-    "selected_odds": 1.75,
-    "prediction": "Away Win",
+    "league": "ENGLISH PREMIER LEAGUE",
+    "time": "23:00",
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Bournemouth AFC",
+    "selected_odds": 1.69,
+    "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
       "homeForm": [
@@ -125,12 +100,162 @@
     }
   },
   {
-    "league": "VIETNAM LEAGUE 1",
-    "time": "20:15",
-    "home_team": "Cong An Ha Noi FC",
-    "away_team": "Bac Ninh FC",
+    "league": "ENGLISH PREMIER LEAGUE",
+    "time": "04:00",
+    "home_team": "Newcastle United",
+    "away_team": "Manchester City",
+    "selected_odds": 1.73,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "20:30",
+    "home_team": "Bolton Wanderers",
+    "away_team": "Burnley",
+    "selected_odds": 1.74,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "20:30",
+    "home_team": "Sheffield United",
+    "away_team": "Middlesbrough",
+    "selected_odds": 1.7,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home_team": "Blackburn Rovers",
+    "away_team": "Birmingham City",
+    "selected_odds": 1.72,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home_team": "Cardiff City",
+    "away_team": "Millwall",
+    "selected_odds": 1.77,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home_team": "Charlton Athletic",
+    "away_team": "Southampton",
+    "selected_odds": 1.77,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home_team": "Lincoln City",
+    "away_team": "West Bromwich Albion",
     "selected_odds": 1.79,
-    "prediction": "Over Goals",
+    "prediction": "Home Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
       "homeForm": [
@@ -150,35 +275,10 @@
     }
   },
   {
-    "league": "OMAN SULTAN CUP",
-    "time": "23:45",
-    "home_team": "Al Nasr [OMA]",
-    "away_team": "Fanja SC",
-    "selected_odds": 1.75,
-    "prediction": "Away Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    }
-  },
-  {
-    "league": "OMAN SULTAN CUP",
-    "time": "21:00",
-    "home_team": "CA Bizertin",
-    "away_team": "PS Sakiet Eddaier",
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home_team": "Portsmouth",
+    "away_team": "Watford",
     "selected_odds": 1.7,
     "prediction": "Over Goals",
     "api_stats": {
@@ -200,11 +300,61 @@
     }
   },
   {
-    "league": "OMAN SULTAN CUP",
-    "time": "21:00",
-    "home_team": "Stade Tunisien",
-    "away_team": "JS Omrane",
-    "selected_odds": 1.78,
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home_team": "Preston North End",
+    "away_team": "Derby County",
+    "selected_odds": 1.73,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home_team": "Queens Park Rangers",
+    "away_team": "Bristol City",
+    "selected_odds": 1.64,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home_team": "Stoke City",
+    "away_team": "Wrexham",
+    "selected_odds": 1.66,
     "prediction": "Away Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -225,11 +375,161 @@
     }
   },
   {
-    "league": "ISRAEL STATE CUP",
-    "time": "20:00",
-    "home_team": "Hapoel Jerusalem",
-    "away_team": "Hapoel Haifa",
-    "selected_odds": 1.8,
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home_team": "West Ham United",
+    "away_team": "Norwich City",
+    "selected_odds": 1.7,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home_team": "Wolverhampton Wanderers",
+    "away_team": "Swansea City",
+    "selected_odds": 1.74,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "AUSTRALIA A LEAGUE",
+    "time": "16:40",
+    "home_team": "Western Sydney Wanderers FC",
+    "away_team": "Newcastle Jets",
+    "selected_odds": 1.72,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "AUSTRALIA A LEAGUE",
+    "time": "20:30",
+    "home_team": "Club Brugge",
+    "away_team": "Royal Charleroi SC",
+    "selected_odds": 1.74,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "AUSTRALIA A LEAGUE",
+    "time": "23:00",
+    "home_team": "KV Kortrijk",
+    "away_team": "Cercle Brugge",
+    "selected_odds": 1.73,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "AUSTRALIA A LEAGUE",
+    "time": "01:15",
+    "home_team": "Oud Heverlee Leuven",
+    "away_team": "KVC Westerlo",
+    "selected_odds": 1.77,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "AUSTRALIA A LEAGUE",
+    "time": "03:45",
+    "home_team": "RAAL La Louviere",
+    "away_team": "SK Beveren",
+    "selected_odds": 1.74,
     "prediction": "Home Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -250,10 +550,85 @@
     }
   },
   {
-    "league": "ISRAEL STATE CUP",
-    "time": "15:00",
-    "home_team": "Eastern SC",
-    "away_team": "Tai Po",
+    "league": "AUSTRALIA A LEAGUE",
+    "time": "03:45",
+    "home_team": "Standard Liege",
+    "away_team": "Union Saint Gilloise",
+    "selected_odds": 1.8,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ITALY SERIE B",
+    "time": "00:15",
+    "home_team": "Avellino",
+    "away_team": "Juve Stabia",
+    "selected_odds": 1.71,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ITALY SERIE B",
+    "time": "23:00",
+    "home_team": "Saint Johnstone FC",
+    "away_team": "Aberdeen",
+    "selected_odds": 1.76,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ITALY SERIE B",
+    "time": "23:00",
+    "home_team": "Celtic",
+    "away_team": "Motherwell",
     "selected_odds": 1.79,
     "prediction": "Over Goals",
     "api_stats": {
@@ -275,11 +650,86 @@
     }
   },
   {
-    "league": "ISRAEL STATE CUP",
-    "time": "00:00",
-    "home_team": "Kawkab Marrakech",
-    "away_team": "FUS Rabat",
-    "selected_odds": 1.78,
+    "league": "ITALY SERIE B",
+    "time": "23:00",
+    "home_team": "Dundee FC",
+    "away_team": "St  Mirren",
+    "selected_odds": 1.75,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ITALY SERIE B",
+    "time": "23:00",
+    "home_team": "Falkirk",
+    "away_team": "Dundee United",
+    "selected_odds": 1.74,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "ITALY SERIE B",
+    "time": "01:45",
+    "home_team": "Kilmarnock",
+    "away_team": "Rangers FC",
+    "selected_odds": 1.64,
+    "prediction": "Over Goals",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    }
+  },
+  {
+    "league": "INDONESIA SUPER LEAGUE",
+    "time": "16:30",
+    "home_team": "Bali United",
+    "away_team": "Persebaya Surabaya",
+    "selected_odds": 1.57,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
