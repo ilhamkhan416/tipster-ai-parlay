@@ -1,425 +1,9 @@
 [
   {
-    "league": "ENGLISH PREMIER LEAGUE",
-    "time": "03:30",
-    "home_team": "Coventry City",
-    "away_team": "Brentford",
-    "selected_odds": 1.72,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Coventry City dan Brentford di ENGLISH PREMIER LEAGUE."
-  },
-  {
-    "league": "ENGLISH PREMIER LEAGUE",
-    "time": "03:30",
-    "home_team": "Crystal Palace",
-    "away_team": "Bournemouth AFC",
-    "selected_odds": 1.79,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Crystal Palace dan Bournemouth AFC di ENGLISH PREMIER LEAGUE."
-  },
-  {
-    "league": "ENGLISH PREMIER LEAGUE",
-    "time": "03:30",
-    "home_team": "Fulham",
-    "away_team": "Arsenal",
-    "selected_odds": 1.77,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Fulham dan Arsenal di ENGLISH PREMIER LEAGUE."
-  },
-  {
-    "league": "ENGLISH PREMIER LEAGUE",
-    "time": "03:30",
-    "home_team": "Newcastle United",
-    "away_team": "Nottingham Forest",
-    "selected_odds": 1.7,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Newcastle United dan Nottingham Forest di ENGLISH PREMIER LEAGUE."
-  },
-  {
-    "league": "ENGLISH PREMIER LEAGUE",
-    "time": "04:15",
-    "home_team": "Ipswich Town",
-    "away_team": "Chelsea",
-    "selected_odds": 1.6,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Ipswich Town dan Chelsea di ENGLISH PREMIER LEAGUE."
-  },
-  {
     "league": "AUSTRALIA A LEAGUE",
-    "time": "16:40",
-    "home_team": "Brisbane Roar FC",
-    "away_team": "Perth Glory",
-    "selected_odds": 1.72,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Brisbane Roar FC dan Perth Glory di AUSTRALIA A LEAGUE."
-  },
-  {
-    "league": "LIGA PORTUGAL",
-    "time": "04:15",
-    "home_team": "Estoril",
-    "away_team": "FC Alverca",
-    "selected_odds": 1.7,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Estoril dan FC Alverca di LIGA PORTUGAL."
-  },
-  {
-    "league": "LIGA PORTUGAL",
-    "time": "03:45",
-    "home_team": "Aberdeen",
-    "away_team": "Motherwell",
-    "selected_odds": 1.69,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Aberdeen dan Motherwell di LIGA PORTUGAL."
-  },
-  {
-    "league": "LIGA PORTUGAL",
-    "time": "03:45",
-    "home_team": "Dundee United",
-    "away_team": "Celtic",
-    "selected_odds": 1.78,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Dundee United dan Celtic di LIGA PORTUGAL."
-  },
-  {
-    "league": "LIGA PORTUGAL",
-    "time": "03:45",
-    "home_team": "Hibernian",
-    "away_team": "St  Mirren",
-    "selected_odds": 1.71,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Hibernian dan St  Mirren di LIGA PORTUGAL."
-  },
-  {
-    "league": "LIGA PORTUGAL",
-    "time": "03:45",
-    "home_team": "Kilmarnock",
-    "away_team": "Falkirk",
-    "selected_odds": 1.7,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Kilmarnock dan Falkirk di LIGA PORTUGAL."
-  },
-  {
-    "league": "LIGA PORTUGAL",
-    "time": "03:45",
-    "home_team": "Rangers FC",
-    "away_team": "Dundee FC",
-    "selected_odds": 1.77,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Rangers FC dan Dundee FC di LIGA PORTUGAL."
-  },
-  {
-    "league": "LIGA PORTUGAL",
-    "time": "03:45",
-    "home_team": "Saint Johnstone FC",
-    "away_team": "Heart of Midlothian",
-    "selected_odds": 1.56,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Saint Johnstone FC dan Heart of Midlothian di LIGA PORTUGAL."
-  },
-  {
-    "league": "THAILAND LEAGUE 1",
-    "time": "19:00",
-    "home_team": "Buriram United",
-    "away_team": "BG Pathum United",
-    "selected_odds": 1.78,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Buriram United dan BG Pathum United di THAILAND LEAGUE 1."
-  },
-  {
-    "league": "THAILAND LEAGUE 1",
-    "time": "19:00",
-    "home_team": "Chiangrai United",
-    "away_team": "Port FC",
-    "selected_odds": 1.76,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Chiangrai United dan Port FC di THAILAND LEAGUE 1."
-  },
-  {
-    "league": "LIGA PORTUGAL 2",
-    "time": "02:00",
-    "home_team": "Benfica B",
-    "away_team": "Sporting Lisbon B",
-    "selected_odds": 1.8,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Benfica B dan Sporting Lisbon B di LIGA PORTUGAL 2."
-  },
-  {
-    "league": "LIGA PORTUGAL 2",
-    "time": "02:00",
-    "home_team": "CD Feirense",
-    "away_team": "CD Tondela",
+    "time": "16:00",
+    "home_team": "Central Coast Mariners",
+    "away_team": "Melbourne City FC",
     "selected_odds": 1.67,
     "prediction": "Over Goals",
     "api_stats": {
@@ -439,40 +23,14 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa CD Feirense dan CD Tondela di LIGA PORTUGAL 2."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Central Coast Mariners dan Melbourne City FC di AUSTRALIA A LEAGUE."
   },
   {
-    "league": "LIGA PORTUGAL 2",
-    "time": "04:15",
-    "home_team": "Lusitania FC Lourosa",
-    "away_team": "Uniao Leiria",
-    "selected_odds": 1.71,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Lusitania FC Lourosa dan Uniao Leiria di LIGA PORTUGAL 2."
-  },
-  {
-    "league": "UAE PRO LEAGUE",
-    "time": "20:55",
-    "home_team": "Al Wahda Abu Dhabi",
-    "away_team": "Hatta Dubai",
-    "selected_odds": 1.78,
+    "league": "PORTUGAL CUP",
+    "time": "19:00",
+    "home_team": "FC Felgueiras",
+    "away_team": "Estrela da Amadora",
+    "selected_odds": 1.66,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -491,14 +49,14 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Al Wahda Abu Dhabi dan Hatta Dubai di UAE PRO LEAGUE."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa FC Felgueiras dan Estrela da Amadora di PORTUGAL CUP."
   },
   {
-    "league": "UAE PRO LEAGUE",
-    "time": "20:55",
-    "home_team": "Shabab Al Ahli Dubai",
-    "away_team": "Al Ittihad Kalba",
-    "selected_odds": 1.78,
+    "league": "SAUDI ARABIA PRO LEAGUE",
+    "time": "21:10",
+    "home_team": "Al Ettifaq",
+    "away_team": "Al Fayha FC",
+    "selected_odds": 1.77,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -517,14 +75,14 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Shabab Al Ahli Dubai dan Al Ittihad Kalba di UAE PRO LEAGUE."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Al Ettifaq dan Al Fayha FC di SAUDI ARABIA PRO LEAGUE."
   },
   {
-    "league": "UAE PRO LEAGUE",
-    "time": "23:45",
-    "home_team": "Al Jazira Abu Dhabi",
-    "away_team": "Baniyas SC",
-    "selected_odds": 1.76,
+    "league": "SAUDI ARABIA PRO LEAGUE",
+    "time": "23:10",
+    "home_team": "Al Kholood",
+    "away_team": "Al Hazem FC",
+    "selected_odds": 1.73,
     "prediction": "Over Goals",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
@@ -543,93 +101,15 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Al Jazira Abu Dhabi dan Baniyas SC di UAE PRO LEAGUE."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Al Kholood dan Al Hazem FC di SAUDI ARABIA PRO LEAGUE."
   },
   {
-    "league": "ISRAEL PREMIER LEAGUE",
-    "time": "01:45",
-    "home_team": "Hapoel Haifa",
-    "away_team": "Maccabi Netanya",
-    "selected_odds": 1.8,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Hapoel Haifa dan Maccabi Netanya di ISRAEL PREMIER LEAGUE."
-  },
-  {
-    "league": "ISRAEL PREMIER LEAGUE",
-    "time": "02:00",
-    "home_team": "Hapoel Ramat Gan Givatayim",
-    "away_team": "Hapoel Tel Aviv",
-    "selected_odds": 1.76,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Hapoel Ramat Gan Givatayim dan Hapoel Tel Aviv di ISRAEL PREMIER LEAGUE."
-  },
-  {
-    "league": "ISRAEL PREMIER LEAGUE",
-    "time": "16:30",
-    "home_team": "Jordan U",
-    "away_team": "Lebanon U",
-    "selected_odds": 1.55,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Jordan U dan Lebanon U di ISRAEL PREMIER LEAGUE."
-  },
-  {
-    "league": "MALAYSIA SUPER LEAGUE",
-    "time": "20:15",
-    "home_team": "Kuching City FC",
-    "away_team": "Penang FC",
+    "league": "SAUDI ARABIA PRO LEAGUE",
+    "time": "01:00",
+    "home_team": "Al Ittihad Jeddah",
+    "away_team": "Al Taawoun Buraidah",
     "selected_odds": 1.75,
-    "prediction": "Over Goals",
+    "prediction": "Home Win",
     "api_stats": {
       "h2h": "Catatan Terverifikasi Flashscore",
       "homeForm": [
@@ -647,13 +127,143 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Kuching City FC dan Penang FC di MALAYSIA SUPER LEAGUE."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Al Ittihad Jeddah dan Al Taawoun Buraidah di SAUDI ARABIA PRO LEAGUE."
+  },
+  {
+    "league": "WALES PREMIER LEAGUE",
+    "time": "20:30",
+    "home_team": "Airbus UK Broughton",
+    "away_team": "Connahs Quay Nomads FC",
+    "selected_odds": 1.77,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Airbus UK Broughton dan Connahs Quay Nomads FC di WALES PREMIER LEAGUE."
+  },
+  {
+    "league": "WALES PREMIER LEAGUE",
+    "time": "20:30",
+    "home_team": "Cardiff Met",
+    "away_team": "Barry Town United",
+    "selected_odds": 1.67,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Cardiff Met dan Barry Town United di WALES PREMIER LEAGUE."
+  },
+  {
+    "league": "WALES PREMIER LEAGUE",
+    "time": "22:30",
+    "home_team": "Ammanford",
+    "away_team": "Trefelin BGC",
+    "selected_odds": 1.75,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Ammanford dan Trefelin BGC di WALES PREMIER LEAGUE."
   },
   {
     "league": "JORDAN PRO LEAGUE",
-    "time": "21:00",
-    "home_team": "Al Baqaa [JOR]",
-    "away_team": "Shabab Al Ordon [JOR]",
+    "time": "20:00",
+    "home_team": "Doqarah SC",
+    "away_team": "Al Ramtha",
+    "selected_odds": 1.69,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Doqarah SC dan Al Ramtha di JORDAN PRO LEAGUE."
+  },
+  {
+    "league": "OMAN PROFESSIONAL LEAGUE",
+    "time": "20:45",
+    "home_team": "SUR Club [OMA]",
+    "away_team": "Dhofar Club",
+    "selected_odds": 1.78,
+    "prediction": "Home Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa SUR Club [OMA] dan Dhofar Club di OMAN PROFESSIONAL LEAGUE."
+  },
+  {
+    "league": "OMAN PROFESSIONAL LEAGUE",
+    "time": "23:20",
+    "home_team": "Sohar",
+    "away_team": "Saham",
     "selected_odds": 1.74,
     "prediction": "Home Win",
     "api_stats": {
@@ -673,91 +283,13 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Al Baqaa [JOR] dan Shabab Al Ordon [JOR] di JORDAN PRO LEAGUE."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Sohar dan Saham di OMAN PROFESSIONAL LEAGUE."
   },
   {
-    "league": "JORDAN PRO LEAGUE",
-    "time": "00:00",
-    "home_team": "Al Faisaly [JOR]",
-    "away_team": "Al Salt",
-    "selected_odds": 1.71,
-    "prediction": "Over Goals",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Al Faisaly [JOR] dan Al Salt di JORDAN PRO LEAGUE."
-  },
-  {
-    "league": "OMAN PROFESSIONAL LEAGUE",
-    "time": "20:45",
-    "home_team": "Oman Club",
-    "away_team": "Ibri Club",
-    "selected_odds": 1.64,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Oman Club dan Ibri Club di OMAN PROFESSIONAL LEAGUE."
-  },
-  {
-    "league": "OMAN PROFESSIONAL LEAGUE",
-    "time": "20:55",
-    "home_team": "Al Nahda [OMA]",
-    "away_team": "Fanja SC",
-    "selected_odds": 1.73,
-    "prediction": "Home Win",
-    "api_stats": {
-      "h2h": "Catatan Terverifikasi Flashscore",
-      "homeForm": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "awayForm": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Al Nahda [OMA] dan Fanja SC di OMAN PROFESSIONAL LEAGUE."
-  },
-  {
-    "league": "OMAN PROFESSIONAL LEAGUE",
-    "time": "23:15",
-    "home_team": "Al Seeb",
-    "away_team": "Al Shabab [OMA]",
+    "league": "AUSTRALIA WOMEN A LEAGUE",
+    "time": "13:15",
+    "home_team": "Central Coast Mariners [w]",
+    "away_team": "Melbourne City FC [w]",
     "selected_odds": 1.8,
     "prediction": "Home Win",
     "api_stats": {
@@ -777,6 +309,32 @@
         "D"
       ]
     },
-    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Al Seeb dan Al Shabab [OMA] di OMAN PROFESSIONAL LEAGUE."
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Central Coast Mariners [w] dan Melbourne City FC [w] di AUSTRALIA WOMEN A LEAGUE."
+  },
+  {
+    "league": "JAPAN WOMEN EMPRESS CUP",
+    "time": "09:05",
+    "home_team": "Mynavi Sendai [w] [n]",
+    "away_team": "Albirex Niigata [w]",
+    "selected_odds": 1.75,
+    "prediction": "Away Win",
+    "api_stats": {
+      "h2h": "Catatan Terverifikasi Flashscore",
+      "homeForm": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "awayForm": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "ai_analysis": "Analisis taktis mendalam berdasarkan tren performa Mynavi Sendai [w] [n] dan Albirex Niigata [w] di JAPAN WOMEN EMPRESS CUP."
   }
 ]
