@@ -1,10 +1,10 @@
 [
   {
-    "league": "AUSTRALIA A LEAGUE",
-    "time": "16:00",
-    "home": "Central Coast Mariners",
-    "away": "Melbourne City FC",
-    "odds": 1.67,
+    "league": "ENGLISH PREMIER LEAGUE",
+    "time": "04:00",
+    "home": "Leeds United",
+    "away": "Everton",
+    "odds": 1.78,
     "pick": "Over Goals",
     "home_form": [
       "W",
@@ -22,77 +22,11 @@
     ]
   },
   {
-    "league": "PORTUGAL CUP",
-    "time": "19:00",
-    "home": "FC Felgueiras",
-    "away": "Estrela da Amadora",
-    "odds": 1.66,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "SAUDI ARABIA PRO LEAGUE",
-    "time": "21:10",
-    "home": "Al Ettifaq",
-    "away": "Al Fayha FC",
-    "odds": 1.77,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "SAUDI ARABIA PRO LEAGUE",
-    "time": "23:10",
-    "home": "Al Kholood",
-    "away": "Al Hazem FC",
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "20:30",
+    "home": "Millwall",
+    "away": "Wolverhampton Wanderers",
     "odds": 1.73,
-    "pick": "Over Goals",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "SAUDI ARABIA PRO LEAGUE",
-    "time": "01:00",
-    "home": "Al Ittihad Jeddah",
-    "away": "Al Taawoun Buraidah",
-    "odds": 1.75,
     "pick": "Home Win",
     "home_form": [
       "W",
@@ -110,98 +44,10 @@
     ]
   },
   {
-    "league": "WALES PREMIER LEAGUE",
-    "time": "20:30",
-    "home": "Airbus UK Broughton",
-    "away": "Connahs Quay Nomads FC",
-    "odds": 1.77,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "WALES PREMIER LEAGUE",
-    "time": "20:30",
-    "home": "Cardiff Met",
-    "away": "Barry Town United",
-    "odds": 1.67,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "WALES PREMIER LEAGUE",
-    "time": "22:30",
-    "home": "Ammanford",
-    "away": "Trefelin BGC",
-    "odds": 1.75,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "JORDAN PRO LEAGUE",
-    "time": "20:00",
-    "home": "Doqarah SC",
-    "away": "Al Ramtha",
-    "odds": 1.69,
-    "pick": "Home Win",
-    "home_form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-    ],
-    "away_form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "league": "OMAN PROFESSIONAL LEAGUE",
-    "time": "20:45",
-    "home": "SUR Club [OMA]",
-    "away": "Dhofar Club",
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home": "Birmingham City",
+    "away": "Portsmouth",
     "odds": 1.78,
     "pick": "Home Win",
     "home_form": [
@@ -220,11 +66,11 @@
     ]
   },
   {
-    "league": "OMAN PROFESSIONAL LEAGUE",
-    "time": "23:20",
-    "home": "Sohar",
-    "away": "Saham",
-    "odds": 1.74,
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home": "Bristol City",
+    "away": "West Ham United",
+    "odds": 1.59,
     "pick": "Home Win",
     "home_form": [
       "W",
@@ -242,10 +88,120 @@
     ]
   },
   {
-    "league": "AUSTRALIA WOMEN A LEAGUE",
-    "time": "13:15",
-    "home": "Central Coast Mariners [w]",
-    "away": "Melbourne City FC [w]",
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home": "Derby County",
+    "away": "Blackburn Rovers",
+    "odds": 1.69,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home": "Middlesbrough",
+    "away": "Preston North End",
+    "odds": 1.68,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home": "Norwich City",
+    "away": "Lincoln City",
+    "odds": 1.62,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home": "Southampton",
+    "away": "Cardiff City",
+    "odds": 1.76,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home": "Swansea City",
+    "away": "Charlton Athletic",
+    "odds": 1.5,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home": "Watford",
+    "away": "Queens Park Rangers",
     "odds": 1.8,
     "pick": "Home Win",
     "home_form": [
@@ -264,12 +220,430 @@
     ]
   },
   {
-    "league": "JAPAN WOMEN EMPRESS CUP",
-    "time": "09:05",
-    "home": "Mynavi Sendai [w] [n]",
-    "away": "Albirex Niigata [w]",
-    "odds": 1.75,
-    "pick": "Away Win",
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home": "West Bromwich Albion",
+    "away": "Stoke City",
+    "odds": 1.67,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "23:00",
+    "home": "Wrexham",
+    "away": "Bolton Wanderers",
+    "odds": 1.8,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH CHAMPIONSHIP",
+    "time": "01:30",
+    "home": "Burnley",
+    "away": "Sheffield United",
+    "odds": 1.71,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "AUSTRALIA A LEAGUE",
+    "time": "12:00",
+    "home": "Auckland FC",
+    "away": "Adelaide United",
+    "odds": 1.79,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "AUSTRALIA A LEAGUE",
+    "time": "16:00",
+    "home": "Western Sydney Wanderers FC",
+    "away": "Macarthur FC",
+    "odds": 1.66,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "JAPAN EMPEROR CUP",
+    "time": "12:45",
+    "home": "Kashima Antlers [n]",
+    "away": "Gamba Osaka",
+    "odds": 1.7,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "23:00",
+    "home": "AFC Wimbledon",
+    "away": "Peterborough United",
+    "odds": 1.63,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "23:00",
+    "home": "Barnsley",
+    "away": "Notts County",
+    "odds": 1.78,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "23:00",
+    "home": "Blackpool",
+    "away": "Doncaster Rovers",
+    "odds": 1.63,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "23:00",
+    "home": "Bromley",
+    "away": "Stevenage FC",
+    "odds": 1.8,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "23:00",
+    "home": "Leyton Orient",
+    "away": "Oxford United",
+    "odds": 1.65,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "23:00",
+    "home": "Reading",
+    "away": "Milton Keynes Dons",
+    "odds": 1.77,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "23:00",
+    "home": "Sheffield Wednesday",
+    "away": "Huddersfield Town",
+    "odds": 1.8,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "23:00",
+    "home": "Wigan Athletic",
+    "away": "Bradford City",
+    "odds": 1.59,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH LEAGUE ONE",
+    "time": "23:00",
+    "home": "Wycombe Wanderers",
+    "away": "Leicester City",
+    "odds": 1.63,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH LEAGUE TWO",
+    "time": "23:00",
+    "home": "Accrington Stanley",
+    "away": "Shrewsbury Town",
+    "odds": 1.79,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH LEAGUE TWO",
+    "time": "23:00",
+    "home": "Colchester United",
+    "away": "Rotherham United",
+    "odds": 1.78,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH LEAGUE TWO",
+    "time": "23:00",
+    "home": "Crewe Alexandra",
+    "away": "Oldham Athletic",
+    "odds": 1.79,
+    "pick": "Home Win",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH LEAGUE TWO",
+    "time": "23:00",
+    "home": "Grimsby Town",
+    "away": "Tranmere Rovers",
+    "odds": 1.73,
+    "pick": "Over Goals",
+    "home_form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+    ],
+    "away_form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+    ]
+  },
+  {
+    "league": "ENGLISH LEAGUE TWO",
+    "time": "23:00",
+    "home": "Newport County",
+    "away": "Barnet",
+    "odds": 1.76,
+    "pick": "Home Win",
     "home_form": [
       "W",
       "D",
